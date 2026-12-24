@@ -1,0 +1,124 @@
+#modal:has(#squadPanel){box-sizing:border-box;width:min(690px,94vw);padding:19px 24px;max-height:89vh}
+#squadPanel{line-height:1.45}
+#squadPanel h2{margin:5px 0 11px}
+#squadPanel h3{margin:18px 0 5px;font-size:15px}
+#squadPanel p{line-height:1.68;font-size:13px;color:#b7cedd;margin:7px 0 12px}
+#squadPanel p.red{color:var(--r)}
+#squadPanel .ftPair{display:flex;gap:10px;align-items:center;margin:6px 0;background:#162d3b;border:1px solid #345066;border-radius:7px;padding:8px 11px}
+#squadPanel .ftPair>div{flex:1;min-width:100px}
+#squadPanel .ftPair b{display:block;color:#eefaff;font-size:15px}
+#squadPanel .ftPair small{font-size:12px;color:#a1bdca;display:block}
+#squadPanel .ftPair .ftMember{display:inline-block;margin-right:14px;color:#88e1ff}
+#squadPanel select{background:#0b1d2c;color:#cfe3ee;border:1px solid #416174;padding:6px;border-radius:4px}
+#squadPanel label{color:#a1bdca;font-size:12px}
+#squadBack{margin-top:9px}
+@media(max-width:680px){#squadPanel .ftPair{flex-wrap:wrap}#squadPanel .ftPair>div{flex-basis:100%}}
+#modal:has(#ftRoute){box-sizing:border-box;width:min(965px,96vw,calc(95vh + 230px));padding:16px 19px;max-height:95vh;overscroll-behavior:contain}
+#ftRoute{line-height:1.35;font-variant-numeric:tabular-nums}
+#ftRoute header,#ftRoute .ftScrub,#ftRoute .ftTools,#ftRoute .ftHeading>div{display:flex;gap:7px;align-items:center}
+#ftRoute header{justify-content:space-between;margin-bottom:12px}
+#ftRoute header h2{margin:2px 0 0;font-size:21px}
+#ftRoute header small{color:#67dfff;letter-spacing:1px}
+#ftRoute button{font-size:13px;padding:8px 10px;white-space:nowrap}
+#ftRoute .ftLayout{display:grid;grid-template-columns:minmax(0,1fr) minmax(306px,36%);gap:18px}
+#ftRoute .ftMap{position:relative;background:#091722;border:1px solid #345066;border-radius:7px;overflow:hidden}
+#ftBoard{display:block;width:100%;height:auto;touch-action:none;cursor:crosshair;user-select:none}
+#ftBoard text{font:700 13px system-ui;letter-spacing:0;text-anchor:middle;paint-order:stroke}
+#ftZoom,#ftScale{position:absolute;background:#0a1925dd;right:6px}
+#ftZoom{top:6px}
+#ftScale{bottom:6px;color:#b4ced9;pointer-events:none;border-radius:4px;padding:4px 7px}
+#ftRoute .ftScrub{margin-top:8px}
+#ftRoute output{color:#7bddff;text-align:right;font-weight:700;width:45px}
+#ftRoute input{accent-color:#55cff4;flex:1;min-width:50px;cursor:pointer}
+#ftRoute aside{min-width:0;display:flex;flex-direction:column}
+#ftMembers{display:grid;gap:6px}
+#ftMembers button{display:grid;grid-template-columns:1fr auto;text-align:left;gap:3px;padding:9px 11px;border:1px solid #334e61;border-left:3px solid var(--ink);width:100%;background:#162b39}
+#ftMembers button[aria-pressed=true]{border-color:var(--ink);background:#213c4e}
+#ftMembers button:hover{background:#243f52}
+#ftMembers strong{color:var(--ink);font-size:14px}
+#ftMembers b,#ftMembers small:last-child{text-align:right}
+#ftMembers small,#ftRoute .ftHeading small{font:12px/1.45 system-ui;color:#b6cdd9}
+#ftRoute .ftTools{margin:11px 0;flex-wrap:wrap}
+#ftRoute .ftTools button{flex:1;padding:7px 5px}
+#ftRoute .ftHeading{padding:11px;border-radius:7px;background:#102633}
+#ftRoute .ftHeading>div{margin-bottom:7px}
+#ftRoute .ftHeading button{padding:5px 8px}
+#ftAim{margin-left:auto}
+#ftAim[aria-pressed=true]{color:#ffda75}
+#ftRoute p{font:13px/1.65 system-ui;color:#b7cdda;margin:12px 0}
+#ftMessage{margin-top:auto;color:#71e4c3;font-size:13px;padding:5px 0 11px}
+#ftMessage.warn{color:#ffce80}
+#ftCommit{width:100%}
+@media(max-width:770px){
+ #modal:has(#ftRoute){width:96vw;padding:12px}
+ #ftRoute .ftLayout{grid-template-columns:1fr;gap:12px}
+ #ftRoute .ftMap{max-width:min(59vh,100%);margin:auto}
+ #ftRoute header h2{font-size:16px}
+ #ftRoute .ftScrub{max-width:min(59vh,100%);margin:6px auto 0}
+}
+#modal:has(#ftResponse){width:min(530px,92vw);max-height:90vh}
+#ftResponse h2{margin:6px 0 12px}
+#ftResponse p,#ftResponse small{font:14px/1.6 system-ui;color:#b9d4df}
+#ftResponse label{display:grid;gap:7px;background:#122837;margin:12px 0;padding:13px;border:1px solid #38586b;border-radius:9px}
+#ftResponse select{padding:9px;background:#091c2a;color:#ffe09a;border:1px solid #627984;border-radius:6px;font:14px system-ui}
+#ftResponse footer{display:flex;gap:10px;justify-content:flex-end;margin-top:16px}
+#ftSkills:not([hidden]),#ftChoices:not(:empty){display:flex;gap:5px;align-items:center;flex-wrap:wrap;margin:0 0 10px}
+#ftChoices:not(:empty){margin:10px 0 0}
+#ftSkills button,#ftChoices button{padding:7px 9px;flex:1}
+#ftSkills [aria-pressed=true],#ftChoices [aria-pressed=true]{background:#144558;color:#9aeaff;border-color:#52b8d8}
+#ftChoices small{font:12px/1.4 system-ui;color:#abd4e6}
+#ftChoices .ftHang{display:flex;align-items:center;gap:6px;flex:1 1 100%;font-size:13px}
+#ftChoices .ftHang input{width:64px;background:#0c2130;color:#e0f2ff;border:1px solid #415d71;border-radius:4px;padding:4px}
+#ftHeight svg{display:block;width:100%;margin-top:5px;background:#102633;border-radius:6px}
+#ftHeight text{fill:#bfdae4;font:13px system-ui}
+#ftRoute:has(#ftHeight svg) .ftMap{max-width:min(100%,max(320px,calc(95vh - 220px)));margin:auto}
+
+/* Both views share one set of per-member route drafts. */
+#ftRoute:focus{outline:none}
+#ftView{margin-left:auto}
+#ftHold{margin:0 0 6px}
+#ftLiveTools,#ftCurrent{display:none}
+body:has(#modal[open] #ftRoute.live)>div{visibility:hidden}
+#modal:has(#ftRoute.live){position:fixed;inset:0 14px 0 auto;margin:auto 0;width:min(356px,94vw);max-height:95vh;padding:15px;background:#102632f7;box-shadow:0 4px 22px #06152255}
+#modal:has(#ftRoute.live)::backdrop{background:transparent;backdrop-filter:none}
+#ftRoute.live .ftLayout{display:block}
+#ftRoute.live .ftDiagram,#ftRoute.live #ftAim,#ftRoute.live .ftHeading small{display:none}
+#ftRoute.live .ftHeading{padding:7px 10px}
+#ftRoute.live .ftHeading>div{justify-content:space-between;font-size:12px;margin:0 0 3px}
+#ftRoute.live header h2{font-size:15px}
+#ftRoute.live header button{font-size:12px;padding:6px}
+#ftRoute.live #ftCurrent{display:block;font-size:13px;font-weight:650;color:#ffe29b;margin:4px 0 10px}
+#ftRoute.live #ftLiveTools{display:flex;gap:6px}
+#ftLiveTools button{flex:1}
+#ftRoute.live #ftHint{font-size:12px;line-height:1.5;margin:9px 0}
+#ftRoute.live #ftMessage{margin-top:5px;font-size:12px}
+#ftRoute.live #ftMembers button{padding:6px 9px}
+#ftRoute.executing aside>:not(#ftCurrent),#ftRoute.executing header{display:none}
+#ftRoute.executing #ftCurrent{text-align:center;margin:0}
+@media(max-width:760px){
+ #modal:has(#ftRoute.live){inset:auto 0 6px;margin:0 auto;max-height:44vh;width:96vw}
+ #ftRoute.live #ftMembers{display:flex}
+ #ftRoute.live #ftMembers button{display:flex;flex-direction:column}
+}
+@media(max-height:730px){
+ #ftRoute.live header,#ftRoute.live #ftSkills,#ftRoute.live #ftCurrent,#ftRoute.live .ftTools{margin:3px 0 6px}
+ #ftRoute.live #ftMembers button{padding:4px 7px}
+ #ftRoute.live #ftMembers small{font-size:11px}
+ #ftRoute.live button{padding:6px 8px}
+}
+/* Keep HP and the member's active condition visible, move full stats to hover. */
+body[data-squad="10"] #roster{left:10px;width:128px;padding:6px;max-height:calc(100vh - 170px)}
+body[data-squad="10"] #roster button{font-size:12px;line-height:15px;padding:4px 5px;margin-top:2px}
+body[data-squad="10"] #roster button small{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:10px;line-height:12px}
+body[data-squad="10"] #roster kbd{min-width:15px;margin-right:4px;font:600 11px/14px monospace}
+body[data-squad="10"] #roster em{font-size:11px}
+body[data-squad="10"] #roster .hp{display:none}
+body[data-squad="10"] #roster button[data-linked=true]{border-left-color:#61e9ed99}
+@media(max-height:590px),(max-width:900px){
+ body[data-squad="10"] #roster{width:116px;left:5px;padding:4px}
+ body[data-squad="10"] #roster button{padding:3px}
+ body[data-squad="10"] #roster button small{display:none}
+}
+/* Keep the ten-model roster clear of the wrapped dock in landscape windows. */
+@media(max-width:780px){body[data-squad="10"] #roster{max-height:calc(100vh - 236px)}}
+@media(max-width:486px){body[data-squad="10"] #roster{max-height:calc(100vh - 300px)}}

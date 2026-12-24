@@ -1,0 +1,28 @@
+{
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "start": "python3 tools/serve.py",
+    "test:mission": "node build.mjs && node --test mission-qa.mjs && node match-qa.cjs && node live-qa.cjs && node season-qa.cjs 6 --sizes && node season-qa.cjs 12",
+    "test:v19": "npm run build && node --test airborne-qa.mjs field-qa.mjs camera171-qa.mjs && node airborne-qa.cjs && node route19-qa.cjs && node vertical-qa.walk.cjs && node vertical-qa.cjs && node lens-qa.cjs && node lens-qa.cjs --faces && node season-qa.cjs 6 && node season-qa.cjs 4 --saved",
+    "test:deck": "npm run build && node command-qa.cjs && node frames-qa.cjs && node season-qa.cjs 8 --saved",
+    "test:v20": "node build.mjs && node --test combat20-qa.mjs && node hac20-qa.cjs && node hac20-qa.cjs --cpu && node combat20-ui.cjs && node airborne-qa.cjs && node route19-qa.cjs && node season-qa.cjs 6 && node season-qa.cjs 4 --saved && node season-qa.cjs 4 --air",
+    "test": "node --test combat20-qa.mjs airborne-qa.mjs loadouts-qa.mjs roll-light-qa.mjs camera171-qa.mjs mission-qa.mjs field-qa.mjs tests2d/*.test.mjs vertical-qa.mjs cyber-qa.mjs cyber-qa-repeaters.mjs squads-qa.mjs squads-vertical-qa.mjs manual-aro-qa.mjs && node test-rng.mjs && node map-audit.mjs && node trials.cjs --quick --quiet",
+    "test:colors": "node --test roll-light-qa.mjs && node roll-light-qa.cjs && node order-windows-qa.cjs && node burst-qa.cjs && node aid-cinema-qa.cjs",
+    "test:camera": "node build.mjs && node --test camera171-qa.mjs && node lens-qa.cjs && node season-qa.cjs 6 --mech",
+    "test:cycles": "node trials.cjs --quiet && node trials.cjs --batch=1 --batches=3 --save --out=cycles.json && node tools/check-cycles.mjs",
+    "test:ui": "node rescue-qa.cjs && node ui-cycle-qa.cjs && node peek-qa.cjs && node tenth-qa.cjs",
+    "test:release": "npm run build && npm test && npm run test:cycles && node burst-audit.cjs && node aid-cinema-qa.cjs && npm run test:ui && npm run test:orders && npm run test:tactics",
+    "package:offline": "node build.mjs && python3 tools/package-release.py --offline-test",
+    "test:field": "node build.mjs && node --test field-qa.mjs && node interaction-qa.cjs && node model-qa.cjs && node display-qa.cjs && node faq-qa.cjs",
+    "test:controls": "node build.mjs && node fireteam-controls-qa.cjs",
+    "test:orders": "node fireteam-controls-qa.cjs && node order-windows-qa.cjs && node burst-qa.cjs && node manual-aro-qa.mjs --ui && node manual-aro-qa.cjs && node squads-vertical-qa.cjs",
+    "test:tactics": "node advanced-qa.cjs --games=64 --save && node tools/report-advanced.mjs && node tactics-ui-qa.cjs && node vertical-qa.cjs && node cyber-qa.mjs --ui && node squads-qa.cjs && node sight-qa.cjs && node vertical-qa.walk.cjs && node squads-qa-integration.cjs && node cyber-qa.cjs --games=16"
+  },
+  "dependencies": {
+    "esbuild": "^0.25.10",
+    "playwright-core": "^1.55.0",
+    "three": "^0.180.0"
+  }
+}

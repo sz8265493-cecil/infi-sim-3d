@@ -1,0 +1,190 @@
+/* Keep all ten activation keys readable at the 720p demo resolution. */
+#roster{max-height:calc(100vh - 194px);overflow-y:auto;scrollbar-width:thin}
+#roster[hidden]{display:none}
+#roster kbd{display:inline-block;min-width:18px;text-align:center;margin-right:8px;background:#122d39;border-radius:3px;color:var(--b);font:600 12px/16px monospace}
+#roster button.cur kbd{background:var(--b);color:#102833}
+body[data-squad="10"] #roster{padding:8px 7px;width:156px}
+body[data-squad="10"] #roster>small{margin:0 0 5px 6px;letter-spacing:1px}
+body[data-squad="10"] #roster button{display:block;margin-top:3px;padding:4px 8px;line-height:16px;font-size:13px}
+body[data-squad="10"] #roster button small{font-size:10px;line-height:14px;letter-spacing:0}
+body[data-squad="10"] #roster button .hp{margin-top:3px}
+body[data-squad="10"] #roster em{line-height:16px}
+#orderCount{display:flex;align-items:center;gap:9px;font-variant-numeric:tabular-nums}
+#orderCount i{font:13px/1 monospace;letter-spacing:1px}
+#reactions{max-height:calc(100vh - 238px);pointer-events:auto;overflow:auto;scrollbar-width:thin}
+#reactions.dense{font-size:12px;padding:8px}
+#reactions.dense div{padding:3px 0}
+#reactions.dense small{font-size:11px;line-height:1.35}
+#studio footer{bottom:2.5%}
+#slots{display:inline-grid;grid-template-columns:repeat(var(--slots),minmax(0,1fr));width:min(calc(var(--slots)*68px),95vw)}
+#slots button{padding:7px 2px;font-size:14px}
+#studio section{top:50%;transform:translateY(-50%);max-height:calc(100vh - 230px);overflow:auto}
+#studio #specs{letter-spacing:.5px;max-width:42vw}
+#studio #identity{margin:8px 0}
+@media(max-height:740px){
+ body[data-squad="10"] #roster button{padding-block:3px}
+ #slots button{font-size:13px;padding:5px 2px}
+ #studio footer p{margin-bottom:5px}
+}
+@media(max-height:685px),(max-width:960px){
+ body[data-squad="10"] #roster{width:140px}
+ body[data-squad="10"] #roster button{padding:4px 6px}
+ body[data-squad="10"] #roster button small{display:none}
+ #studio section{width:175px;font-size:12px}
+ #studio #identity{font-size:19px}
+ #studio #specs{max-width:31vw}
+ #reactions{max-height:calc(100vh - 216px)}
+}
+@media(max-width:650px){
+ #slots{grid-template-columns:repeat(5,minmax(0,1fr));width:min(95vw,360px)}
+ body[data-squad="4"] #slots{grid-template-columns:repeat(4,minmax(0,1fr))}
+ #slots button{padding:3px 2px;font-size:12px}
+}
+
+#studio header small{font-size:12px}
+#studio #specs{font:600 14px/1.75 system-ui;max-width:29vw;color:#c2dbe7}
+#studio #identity{font-size:clamp(19px,2.1vw,32px)}
+#studio #status{font-size:13px}
+@media(max-width:900px){#studio #specs{font-size:11px}#studio #identity{font-size:16px}}
+
+/* Profile data and current status stay separate from the model's color. */
+#score b small{font:600 10px/1.3 system-ui;text-align:center;letter-spacing:1px}
+.badge .badgeState{font:600 11px/17px system-ui;display:block}
+.badge[data-state="nwi"],#roster button[data-state="nwi"] small{color:#ffe08c}
+.badge[data-state^="unconscious"]{opacity:.92;background:#182530;color:#d5dfe1;border-style:dashed;pointer-events:none}
+#roster button[data-state^="unconscious"]{opacity:.85;color:#9db4bd}
+#roster button[data-state="dead"]{opacity:.52}
+#roster button[data-state^="unconscious"] small{color:#ffd995}
+#studio{--accent:var(--b)}
+#studio[data-side="1"]{--accent:var(--r)}
+#studio header{top:5%;left:3%;width:28%;max-width:400px;max-height:calc(100% - 195px);overflow:auto;cursor:default;scrollbar-width:thin}
+#studio header>small:first-child{color:var(--accent);letter-spacing:.8px;font-size:13px}
+#studio #identity{font:750 clamp(18px,1.6vw,29px)/1.2 system-ui;overflow-wrap:anywhere}
+#studio #specs{font:600 13px/1.6 system-ui;letter-spacing:0}
+#studio h3{font-size:12px;letter-spacing:1px;margin:16px 0 6px;color:#94adb8}
+#statsGrid{display:grid;grid-template-columns:repeat(5,1fr);gap:3px;margin:16px 0 6px}
+#statsGrid div{background:#0c2431c9;text-align:center;padding:6px 1px;border-radius:3px}
+#statsGrid div:nth-child(8){background:#224352;color:var(--accent)}
+#statsGrid small{font:600 11px/1.5 monospace;color:#9bb3bf}
+#statsGrid b{font:700 18px/1.3 monospace}
+.liveline{font:650 14px/1.7 system-ui;color:var(--accent)}
+.chips{display:flex;flex-wrap:wrap;gap:5px}
+.chips span,#nwiChoice{font:550 12px/18px system-ui;background:#112b3b;border:1px solid #87b8c335;padding:3px 6px;border-radius:4px}
+#nwiChoice{margin-top:9px;color:var(--y);border-color:#e7cd784d}
+#studio section{width:24%;max-width:350px;top:46%;scrollbar-width:thin;max-height:calc(100% - 245px)}
+#loadout{font:500 13px/1.5 system-ui;overflow-wrap:anywhere}
+#loadout small{color:var(--accent);font:600 12px/1.6 monospace}
+#loadout strong{display:block;margin:6px 0 10px;font-size:17px;line-height:1.3}
+#loadout p{font-size:12px;margin:12px 0;color:#b6c9cf}
+#modelFiles{border-top:1px solid #fff2;padding-top:10px;font-size:12px}
+#modelFiles summary{cursor:pointer;color:#d5e4ea}
+#slots{width:min(calc(var(--slots)*100px),96vw)}
+#slots button{min-height:31px;white-space:nowrap;font-size:clamp(11px,1.08vw,14px);padding:5px 1px}
+#slots button.hot{color:#132d39}
+@media(max-width:1100px){#studio section{padding:12px}#studio #identity{font-size:17px}
+#studio header{max-height:calc(100% - 155px)}#studio header>small:first-child,#studio #specs,#loadout{font-size:11px}
+#statsGrid div{padding:4px 1px}#statsGrid b{font-size:15px}#statsGrid small{font-size:10px}
+#loadout strong{font-size:14px}#studio h3{margin:10px 0 4px}}
+
+/* Field medicine */
+#tools button{padding:8px 10px}
+#tools #rescue,#aidToggle{color:#88f5cc;border-color:#82f8cd69}
+#aidToggle:hover{background:#1c5757}
+dialog:has(#aidPanel){width:min(790px,96vw);padding:24px 26px;max-height:93vh}
+#aidPanel{line-height:1.45;font-variant-numeric:tabular-nums}
+#aidPanel h2{margin:5px 0 16px;font-size:23px}
+#aidPanel h3{display:flex;align-items:center;gap:12px;margin:16px 0 10px}
+#aidPanel small{font:500 12px/1.65 system-ui;letter-spacing:.3px}
+.aidPatients,.aidChoices{display:grid;grid-template-columns:repeat(3,1fr);gap:9px}
+.aidPatients{max-height:150px;overflow:auto}
+.aidPatients em{float:right;font:500 13px/1.5 monospace}
+#aidPanel [aria-pressed=true]{background:#1d4951;border-color:#64e8d8;box-shadow:inset 0 0 0 1px #64e8d8}
+.aidPatients button,.aidChoices button{text-align:left;padding:10px 12px}
+.aidChoices button>div{display:flex;justify-content:space-between;align-items:center;gap:4px}
+.aidChoices strong{color:#85efc7;font:700 20px/1.6 system-ui;letter-spacing:0}
+.aidChoices span{display:block;font-size:13px;margin:0 0 9px}
+.aidChoices small:last-child{margin-top:5px}
+.aidTokens{padding:12px 0;margin-top:8px}
+.aidTokens select{color:var(--y);border:1px solid #ffffff39;border-radius:4px;background:#0e2835;font:inherit;padding:4px 8px}
+.aidTokens small{margin-top:4px}
+.aidFooter{display:flex;align-items:center;gap:8px;padding-top:14px;border-top:1px solid #ffffff29}
+.aidFooter small{margin-right:auto}
+@media(max-width:1200px){#tools{gap:3px}#tools button{padding:7px;font-size:12px}.score{left:45%}}
+@media(max-width:1000px){#tools{display:grid;grid-template-columns:repeat(4,auto)}#bottom button{padding:7px}#bottom{gap:6px}}
+@media(max-width:720px){.aidChoices,.aidPatients{grid-template-columns:1fr}.aidFooter{flex-wrap:wrap}#aidPanel h3{align-items:start}.brand{display:none}.score{left:0;transform:none}}
+
+/* Reserve real space for the deployment toolbar and the order controls.
+   The score and the first training button must always have separate hit areas. */
+@media (min-width:1001px) and (max-width:1350px){
+ #score{left:44%}
+}
+@media (max-width:1000px){
+ #info,#reactions{top:99px;right:8px}
+ #info{max-height:calc(100vh - 240px);overflow:hidden}
+ #reactions{max-height:calc(100vh - 248px)}
+ #bottom{flex-wrap:wrap;justify-content:center;width:max-content}
+}
+@media (max-width:960px){
+ #info,#reactions{top:88px}
+ #notice{max-width:96vw;white-space:normal;text-wrap:balance;padding:6px 10px}
+ #slots button{white-space:normal;line-height:1.3}
+}
+@media (min-width:781px) and (max-width:1000px){#roster{max-height:calc(100vh - 232px)}}
+@media (max-width:780px){
+ #bottom{padding:7px;gap:5px}
+ #bottom button{padding:6px}
+ #bottom strong{font-size:14px}
+ #orderCount i{font-size:11px;letter-spacing:0}
+ #roster{max-height:calc(100vh - 236px)}
+ #studio header{max-height:calc(100% - 181px)}
+ #slots button{font-size:11px;padding:2px 0}
+}
+@media (max-width:650px){
+ #studio header{width:31%;top:3%;left:2%;max-height:calc(100% - 205px)}
+ #studio section{width:28%;right:2%;top:14%;transform:none;max-height:calc(86% - 195px);padding:8px}
+ #studio #statsGrid{grid-template-columns:repeat(3,minmax(0,1fr))}
+ #studio #statsGrid small{letter-spacing:0}
+ #studio #identity{font-size:15px}
+ #leave{padding:5px 7px;top:2%}
+ #studio #status{font-size:11px}
+ #studio footer{bottom:2%}
+ #studio .chips span{overflow-wrap:anywhere}
+ #info{font-size:11px}
+ #reactions{max-width:42vw;max-height:calc(100vh - 268px)}
+ #notice{bottom:131px;font-size:11px}
+ #bottom{font-size:11px}
+ #bottom strong{font-size:13px}
+ #bottom button{padding:6px 5px}
+ #bottom #muzzle,#bottom #held{min-width:112px}
+ #bottom #muzzle small,#bottom #held small{font-size:11px;letter-spacing:0}
+}
+@media (max-width:486px){
+ #top{align-items:center;gap:5px;top:5px}
+ #score{position:static;padding:6px;gap:4px;font-size:11px;flex:1;max-width:180px}
+ #score b{font-size:16px}
+ #score b small{font-size:9px;letter-spacing:0}
+ #score div small{font-size:9px;letter-spacing:0;white-space:nowrap}
+ #tools{grid-template-columns:repeat(4,auto);gap:3px}
+ #tools button{padding:6px 2px;font-size:11px;white-space:nowrap}
+ #roster{max-height:calc(100vh - 300px)}
+ #studio header{width:34%}
+ #studio section{width:31%;top:10%;max-height:calc(90% - 200px)}
+ #notice{bottom:138px}
+ #bottom{gap:5px;padding:6px}
+ #bottom #orderCount{gap:4px}
+ #bottom small{letter-spacing:0}
+ #bottom #move{font-size:12px}
+ #bottom .meter{margin-top:1px}
+ #roster kbd{margin-right:4px}
+ body[data-squad="10"] #roster{width:113px;padding-inline:4px}
+ #roster button em{font-size:10px}
+ #roster button{font-size:12px}
+ body[data-squad="10"] #roster button{padding-inline:3px;font-size:12px}
+ #info{max-width:42vw}
+ .aidFooter button{font-size:12px}
+}
+@media (max-width:370px){
+ #score div small{white-space:normal;line-height:1.15}
+ #tools{grid-template-columns:repeat(3,auto)}
+ #info,#reactions{top:109px}
+}

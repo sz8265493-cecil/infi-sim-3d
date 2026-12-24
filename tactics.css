@@ -1,0 +1,28 @@
+#modal:has(#tacticsPanel,#smokePlan){width:min(94vw,640px);padding:clamp(16px,2.5vw,28px);box-sizing:border-box}
+#tacticsPanel h2,#smokePlan h2{margin:6px 0 18px;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+#tacticsPanel h2 small{font-size:12px;color:var(--y)}
+.tpGrid{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.tpGrid button{text-align:left;background:#1d3645;border:1px solid #53717d;border-radius:7px;padding:11px 13px;white-space:normal;line-height:1.4}
+.tpGrid button:enabled:hover,.tpGrid button:focus{background:#235266;border-color:var(--b)}
+.tpGrid small{margin-top:5px;font:12px/1.5 system-ui;letter-spacing:0;color:#b9d2dd}
+.tpGrid kbd{float:right;padding:0 5px;color:var(--b);margin:0}
+.tpGrid button:disabled{opacity:.52}
+#tacticsPanel p,#smokePlan p{font-size:13px;line-height:1.7}
+#tacticsPanel footer,#smokePlan footer{display:flex;justify-content:space-between;gap:6px;padding-top:12px;border-top:1px solid #d7edff33}
+#smokePlan>div{display:grid;grid-template-columns:1.7fr 1fr;gap:16px;margin-bottom:16px}
+#smokeBoard{display:block;width:100%;cursor:crosshair;border-radius:8px;outline:1px solid #ffffff29;background:#081a27}
+#smokePlan input{accent-color:var(--b)}
+#smokePlan label{font-size:13px}
+#smokeInfo strong{color:var(--b);font-size:15px}
+#tactics,#lab{border-color:#45cad59c;color:#92eef5}
+@media(min-width:1001px) and (max-width:1520px){#score{left:40%}#tools{gap:4px}#tools button{font-size:12px;padding:7px}}
+@media(min-width:1001px) and (max-width:1150px){#score{left:36%}#tools{gap:2px}#tools button{padding:7px 5px}#top .brand small{display:none}}
+@media(max-width:650px){#smokePlan>div{display:block}#smokePlan aside{margin-top:12px}#smokePlan p{margin:6px 0}.tpGrid button{padding:8px}.tpGrid b{font-size:13px}.tpGrid small{font-size:11px}.tpGrid{gap:5px}#smokeBoard{max-height:41vh}}
+#modal:has(#comboPlan,#facingPanel){width:min(94vw,590px);box-sizing:border-box}
+#comboPlan p,#facingPanel p{font:14px/1.65 system-ui;color:#c4dce1}
+#comboPlan footer{display:flex;align-items:center;justify-content:space-between;margin-top:20px}
+#facingPanel{text-align:center}
+#facingPanel h2{margin:5px}
+#bearing{width:min(45vh,300px);touch-action:none;cursor:crosshair}
+#bearingLabel{color:#ffcf69;font-weight:600}
+#facingPanel footer{display:flex;gap:10px;justify-content:center}
