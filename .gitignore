@@ -1,0 +1,12 @@
+node_modules/
+.DS_Store
+.env*
+*.bak
+*.blend[0-9]*
+*.zip
+*.log
+__pycache__/
+.index-*.tmp
+/results.json
+/advanced-results.json
+/cycles.json

@@ -1,0 +1,128 @@
+/* The unit stack uses a single scroll area. Keep the group filters in view. */
+body[data-squad] #roster,body[data-squad][data-hud=roster] #roster{
+ --edge:#345461;--crew:#8af5f4;
+ background:#0b212cf5;border:1px solid #58788899;border-radius:10px;
+ width:clamp(180px,16.2vw,218px);padding:0 6px 6px;scrollbar-color:#50727d #0b222b;
+ box-shadow:0 6px 28px #05181f38;overscroll-behavior:contain
+}
+@media(min-width:601px){
+ body[data-squad] #roster,body[data-squad][data-hud=roster] #roster{
+  left:clamp(7px,1.1vw,18px);top:94px;transform:none;max-height:calc(100vh - var(--command-height,70px) - 123px)
+ }
+ body #notice{bottom:calc(var(--command-height,70px) + 25px);font-size:12px;padding:6px 12px;max-width:calc(100vw - 365px);white-space:normal}
+ body #viewDock:not([hidden]){bottom:calc(var(--command-height,70px) + 61px)}
+}
+.deckTop,.groupTitle,.deckMeta,.teamBand{display:flex;align-items:center}
+.deckTop{position:sticky;top:0;z-index:3;background:#0b212c;gap:3px;min-height:32px;padding:4px 2px}
+.deckTop b{font:700 12px system-ui;flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.deckTab,.deckSize{font:600 11px/20px system-ui;color:#aec7d0}
+.deckTab{cursor:pointer;min-width:25px;text-align:center;border-radius:4px;padding-inline:4px;background:#213c47}
+.deckTab[aria-pressed=true]{color:#102c34;background:#8aebe8}
+.deckGroup{--group-color:#80edeb}
+.deckGroup[data-group="2"]{--group-color:#cdb7ff}
+.groupTitle{height:26px;color:var(--group-color);padding:0 6px;cursor:pointer;font:700 12px/1 monospace;gap:6px;border-top:1px solid var(--edge);letter-spacing:.3px}
+.groupTitle:before{content:"";width:5px;height:5px;border:solid currentColor;border-width:0 1.5px 1.5px 0;transform:rotate(45deg);margin:-3px 2px 0 0}
+.groupTitle[aria-expanded=false]:before{transform:rotate(-45deg);margin-top:0}
+.groupTitle:hover,.deckTab:hover{filter:brightness(1.28);box-shadow:inset 0 0 0 1px #addddd52}
+.groupTitle .members{font-size:10px;color:#b1c9d2;font-weight:500}
+.groupTitle strong{margin-left:auto;font:650 12px system-ui}
+body[data-squad] #roster button.deckCard{
+ display:flex;gap:6px;align-items:center;min-height:34px;line-height:1;margin:0 0 2px;
+ padding:3px 5px;background:#183641;border:1px solid transparent;border-radius:5px;overflow:hidden
+}
+body[data-squad] #roster .rosterMember button.deckCard{padding-right:36px}
+body[data-squad] #roster button.deckCard:enabled:hover{background:#294d59}
+body[data-squad] #roster button.deckCard.cur{background:#224f5d;border-color:var(--group-color);box-shadow:inset 3px 0 var(--group-color)}
+body[data-squad] #roster button.deckCard:disabled{opacity:.78}
+body[data-squad] #roster button.deckCard[data-state=dead]{opacity:.48}
+#roster .deckCard kbd{font:600 11px/19px monospace;margin:0;background:#0e2933;color:#cde6ed}
+#roster .cur.deckCard kbd{background:var(--group-color);color:#092530}
+.deckName{flex:1;min-width:0}
+#roster .deckCard .deckName b,body[data-squad] #roster .deckCard .deckName small{
+ display:block;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;letter-spacing:0
+}
+#roster .deckCard .deckName b{font:650 12px/15px system-ui}
+body[data-squad] #roster .deckCard .deckName small{font:500 10.5px/13px system-ui;color:#b3ccd4}
+.deckMeta{flex-direction:column;align-items:end;gap:1px}
+#roster .deckCard .deckMeta .size{font:500 10px/11px monospace;color:#a5c0cb}
+body[data-squad] #roster .rosterMember .deckMeta em,body[data-squad] #roster .deckMeta em{font:650 11px/13px monospace;color:var(--crew);display:block}
+body[data-squad] #roster .deckCard .deckMeta em.hit{color:#ff9c86}
+.deckCard .personal{font:700 10px/15px monospace;padding:0 3px;color:#ffd47c;background:#524331;border-radius:3px}
+#roster .rosterTeam{padding:0 0 2px 4px;box-shadow:inset 2px 0 var(--teamMark);margin:0 0 5px;background:#ffcc7710}
+#roster .teamBand{color:var(--teamMark);padding:0 5px;font:650 11px/22px system-ui}
+#roster .rosterMember a{background:#392f2b;right:3px;top:4px;bottom:4px}
+#roster .rosterMember a:hover,#roster .rosterMember a[data-ft-action=undo]{background:#71372c}
+#viewDock #missionKey{color:#ffdc94;border-color:#e9b55c;background:#152d37f5;padding-inline:12px;margin-right:4px}
+#viewDock #missionKey:hover{background:#455259}
+#missionKey kbd{padding:0 4px;color:#142c36;background:#ffcd66;font:700 12px/15px monospace;border-radius:3px;margin-left:4px}
+#modal:has(#objectives){max-height:90dvh;overflow:auto;background:linear-gradient(145deg,#183d4a,#0b202c 75%);border-color:#5e8b99}
+#objectives>small{color:#ffd078;letter-spacing:1px}
+#objectives h2,#objectives article>div,#objectives footer,.opTiers{display:flex;align-items:center;gap:12px;justify-content:space-between}
+#objectives h2{margin:6px 0 15px;font-size:24px}
+#objectives h2 span{color:#8ff7ed;font-size:17px}
+#objectives article{background:#09232e;border:1px solid #30515d;border-radius:7px;padding:10px 14px;margin:7px 0}
+#objectives article b{flex:1}
+#objectives article strong{color:#8ff7ed}
+#objectives article small,#objectives footer span{color:#afc7cd;font:12px system-ui;letter-spacing:0}
+#objectives .missionBar{height:5px;border-radius:4px;margin:7px 0 6px;position:relative;overflow:hidden;background:#304852}
+.missionBar i{height:100%;background:linear-gradient(90deg,#299baf,#89f8e9)}
+.missionBar:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent 25%,#071e28 25% 25.6%,transparent 25.6% 50.33%,#071e28 50.33% 50.93%,transparent 50.93% 83.67%,#071e28 83.67% 84.27%,transparent 84.27%)}
+.opTiers{margin:14px 0;font-size:12px;color:#ccdde0;text-align:center;gap:3px}
+.opTiers span{flex:1;border-left:1px solid #41626e}
+.opTiers span:first-child{border:0}
+.opTiers b{display:block;color:#ffcf71}
+#objectives p{font-size:13px;line-height:1.7;color:#d6e1e5}
+#objectives footer{border-top:1px solid #476270;padding-top:15px}
+@media(max-height:809px) and (min-width:601px){
+ body[data-squad] #roster button.deckCard{padding-block:1px;min-height:30px;margin-bottom:1px}
+ #roster .deckCard .deckName b{line-height:14px}
+ body[data-squad] #roster .deckCard .deckName small{line-height:12px}
+}
+@media(min-width:1050px){
+ body[data-mission] #top #tools{display:flex}
+ body[data-mission] #top #score{left:45%}
+}
+@media(min-width:601px) and (max-width:930px){
+ body[data-squad] #roster{width:159px}
+ body #notice{max-width:calc(100vw - 335px);font-size:11px;padding:3px 6px}
+ body #viewDock:not([hidden]){bottom:calc(var(--command-height,70px) + 66px)}
+}
+@media(max-width:600px){
+ body[data-squad][data-hud=roster] #roster{width:215px;top:90px;max-height:calc(100dvh - 226px)}
+ #missionKey kbd{display:none}
+ #viewDock:not([hidden]) button,#viewDock #missionKey{padding:5px 8px;margin:0}
+ #modal:has(#objectives){padding:16px}
+}
+.armyShelf{margin-top:12px;padding:7px 10px 1px;border:1px solid #406473;border-radius:7px;background:#0e2430}
+.armyShelf>div:first-child{display:flex;align-items:center;justify-content:space-between;font-size:13px;color:#e9f3f4}
+#launch .armyShelf .pExamples{margin:5px 0 8px}
+#launch .armyShelf #pSave{padding:3px 6px;background:transparent;color:#8ae9e9;border:0;font-size:12px}
+#launch .pExamples button{white-space:normal;overflow-wrap:anywhere;max-width:100%}
+#launch .pQuick button{font-size:11px}
+.armyLimit{margin:7px 0;font-size:12px;background:#503b23;color:#ffdd98;border-radius:4px;padding:6px 10px;line-height:1.5}
+body[data-mission] #roster kbd{font-size:10px;padding-inline:3px}
+body[data-mission] #roster .deckCard{gap:4px}
+.deckRole{font:600 10px system-ui;color:#ffe09b;margin-right:3px}
+@media(max-height:890px) and (min-height:810px) and (min-width:601px){
+ body[data-mission] #roster button.deckCard{min-height:32px;padding-block:2px}
+}
+body[data-mission] #roster .rosterMember button.deckCard{padding-right:34px}
+body[data-mission] #roster .rosterMember kbd{font-size:10px;padding-inline:1px}
+#roster .deckCard[data-spent=true] kbd{color:#9aa7a9;background:#22323a}
+@media(min-height:810px) and (max-height:890px) and (min-width:601px){
+ body[data-mission] #roster button.deckCard{margin-bottom:1px}
+}
+#pFormations select{max-width:100%}
+#pFormations [data-unplan]{font-size:12px;padding:4px 8px}
+#pFormations .pAi{align-items:center;gap:4px}
+#roster .captainID{margin-left:auto;color:var(--teamMark);font-size:10px}
+#roster .deckCard kbd.captain{background:var(--teamMark);color:#102832}
+#roster .deckCard .deckName .deckRole{padding-right:3px;border-right:1px solid #adcfd355}
+@media(max-width:1100px){
+ #roster .deckCard .deckName b{font-size:11.5px}
+ #roster .teamBand{font-size:10px;padding-inline:2px}
+}
+@media(min-width:980px) and (max-width:1049px){
+ body[data-mission] #top #tools{display:flex}
+ body[data-mission] #top #tools button{padding:6px 4px;font-size:11px}
+}

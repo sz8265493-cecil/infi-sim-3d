@@ -1,0 +1,28 @@
+
+body.in-lobby #lobby{display:block;position:fixed;inset:0;overflow:auto;background:#0e202d;color:#e4f2fa;padding:26px 5vw}
+.faqDeck{max-width:1280px;margin:auto;padding-bottom:30px}
+.faqDeck h1{font:650 28px system-ui;letter-spacing:0;margin:7px 0}
+.faqDeck small,.faqDeck h2{color:#77ddd9}
+.faqDeck p{line-height:1.65;font-size:14px;color:#a8c4d6}
+#findCase{margin:12px 0 18px;background:#142e3e;border:1px solid #3d5e6d;padding:10px 16px;border-radius:8px;width:min(460px,100%)}
+.faqCards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(285px,100%),1fr));gap:12px}
+.faqCards .lesson-card{border-radius:10px;display:flex;flex-direction:column;align-items:start;text-align:left;white-space:normal;height:auto;padding:18px;color:#edf7ff;background:#153243;border:1px solid #2d5260;gap:8px}
+.faqCards .lesson-card:hover{background:#174256;border-color:#76d4d7}
+.faqCards .lesson-card h3{margin:0;font-size:16px;line-height:1.45}
+.faqCards .lesson-card p{font-size:13px;margin:0}
+.faqCards .lesson-card span{color:#ffcb7c;margin-top:auto}
+.faqDeck details{padding:10px;border-bottom:1px solid #405a6c;overflow-wrap:anywhere}
+#lessonBar{background:#0b2131;padding:5px;display:flex;gap:6px;align-items:center;position:sticky;top:0;z-index:9}
+#lessonBar b{flex:1;font-size:14px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+#lessonBar button{font-size:12px;padding:6px}
+body:not(.in-lobby){overflow:auto}
+#faqScene{position:absolute;inset:0;overflow:hidden;touch-action:none;background:#162b3a}
+#faqScene canvas{width:100%!important;height:100%!important;display:block;cursor:crosshair}
+#faqScene span{position:absolute;font-size:11px;pointer-events:none;white-space:nowrap;transform:translate(-50%,-105%);border:1px solid;padding:1px 5px;background:#122633ec;border-radius:4px}
+#faqScene span.selectedMark{background:#705027;color:white!important}
+#faqScene[hidden],#lessonBar[hidden],#lobby[hidden],.faqCards [hidden],body.in-lobby #lessonBar,.lessonPicker,.mapbadge,#homeBtn,#tutorialCatalogBtn{display:none!important}
+@media(max-width:600px){#lessonBar{flex-wrap:wrap}#lessonBar b{min-width:100%;order:-1}body.in-lobby #lobby{padding:15px 10px}.faqCards{grid-template-columns:1fr}}
+.workspace .boardwrap{position:relative!important;flex-shrink:0;width:min(100%,max(340px,61vh))!important;margin:10px auto!important;align-self:center!important;aspect-ratio:1}
+#lessonPanel{max-height:166px;overflow:auto}
+#lessonPanel h3,#lessonPanel p{margin-block:3px}
+@media(max-width:640px){.workspace .boardwrap{width:100%!important}.workspace{padding:8px!important}}

@@ -1,0 +1,38 @@
+dialog:has(#cyberPanel){width:min(812px,96vw);padding:23px 26px;max-height:92vh}
+#cyberPanel{line-height:1.45;font-variant-numeric:tabular-nums}
+#cyberPanel h2{margin:4px 0 14px;font-size:22px}
+#cyberPanel small,#cyberPanel span{display:block;white-space:normal;font:500 12px/1.55 system-ui;letter-spacing:.2px}
+#cyberPanel small{color:#abc3ce}
+#cyberPanel .blue{color:var(--b)}
+#cyberPanel .red{color:var(--r)}
+#cyberPanel [aria-pressed=true]{border-color:#78e7dc;background:#183f48;box-shadow:inset 0 0 0 1px #78e7dc}
+.cyberTargets,.cyberPrograms{display:grid;gap:7px;margin-bottom:14px}
+.cyberTargets{grid-template-columns:repeat(auto-fit,minmax(125px,1fr))}
+.cyberPrograms{grid-template-columns:repeat(3,minmax(0,1fr))}
+.cyberTargets button,.cyberPrograms button{display:flex;flex-direction:column;align-items:flex-start;text-align:left;white-space:normal;gap:4px;padding:10px 12px}
+.cyberTargets b,.cyberPrograms b{font:650 15px/1.3 system-ui}
+.cyberPrograms button div{font:650 19px/1.4 monospace;color:var(--b);margin:4px 0 0}
+.cyberReadout,.cyberActions{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:12px}
+.cyberReadout{background:#091c26;border-radius:4px;padding:10px 12px;font-size:13px;color:#c4dce4}
+.cyberReadout span{margin-left:auto}
+#cyberReset{margin-right:auto}
+@media(max-width:660px){
+ dialog:has(#cyberPanel){padding:14px}
+ .cyberPrograms{grid-template-columns:1fr}
+ .cyberReadout span{margin-left:0}
+}
+#cyberPanel .pitcherGrid{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(210px,1fr);gap:20px;align-items:center}
+#pitcherBoard{width:100%;aspect-ratio:1;display:block;max-height:min(66vh,465px);background:#0c1d27;cursor:crosshair;outline:1px solid #345565;border-radius:4px}
+.pitcherGrid label{display:block;font:600 14px/1.5 system-ui;margin:14px 0}
+.pitcherGrid label:has(:disabled){opacity:.48}
+.pitcherGrid input{accent-color:#70e7e1;vertical-align:middle}
+.pitcherGrid input[type=range]{width:100%}
+#pitcherResult{background:#091d28;border-radius:4px;padding:12px;margin:12px 0;line-height:1.7;font:600 14px/1.6 system-ui}
+#pitcherResult b{color:#ffdb90;font:650 21px/1.8 monospace}
+.pitcherGrid .cyberActions{margin:18px 0 0}
+#pitcherGo{flex:1}
+#pitcherOpen{border-color:#477c8e;color:#81e8ef}
+@media(max-width:660px){
+ #cyberPanel .pitcherGrid{grid-template-columns:1fr;gap:12px}
+ #pitcherBoard{max-height:none}
+}

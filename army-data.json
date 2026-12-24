@@ -1,0 +1,3156 @@
+{
+  "version": "7.26351.308",
+  "metadataSource": "https://api.corvusbelli.com/army/infinity/en/metadata",
+  "sha256": {
+    "201": "92da2a4c86338e0c46a2c858e4a8e7689153a72d55515262fedc3e4703522125",
+    "103": "0a39d3b8ebec667513a552352fd4588b4a6dc7767bd3aa3654df97e1bf0d7720",
+    "metadata": "2cc224c55fb6af2a31916e7adad5d8cbe2409f58705cd9717c40dbcd540d84f4"
+  },
+  "teams": [
+    {
+      "name": "玉京",
+      "factionId": 201,
+      "source": "https://api.corvusbelli.com/army/units/en/201",
+      "version": "7.26351.308",
+      "units": [
+        {
+          "bs": 13,
+          "cc": 19,
+          "ph": 14,
+          "wip": 13,
+          "arm": 4,
+          "bts": 6,
+          "s": 2,
+          "w": 2,
+          "str": false,
+          "ava": 2,
+          "factionId": 201,
+          "unitId": 150,
+          "groupId": 1,
+          "optionId": 16,
+          "unitName": "SHÀNG JÍ INVINCIBLES",
+          "roman": "SHÀNG JÍ",
+          "name": "上级",
+          "points": 45,
+          "swc": 1.0,
+          "type": "HI",
+          "mov": [
+            15,
+            5
+          ],
+          "orders": [
+            {
+              "type": "REGULAR",
+              "list": 1,
+              "total": 1
+            },
+            {
+              "type": "TACTICAL",
+              "list": 1,
+              "total": 1
+            },
+            {
+              "type": "LIEUTENANT",
+              "list": 0,
+              "total": 1
+            }
+          ],
+          "characteristics": [
+            "Cube",
+            "Regular",
+            "Not Impetuous",
+            "Hackable"
+          ],
+          "weapons": [
+            {
+              "id": 3,
+              "name": "AP Heavy Machine Gun",
+              "mod": [],
+              "q": 1
+            },
+            {
+              "id": 212,
+              "name": "Boarding Pistol",
+              "mod": [],
+              "q": 1
+            },
+            {
+              "id": 6,
+              "name": "AP CC Weapon",
+              "mod": [
+                "PS=6"
+              ],
+              "q": 1
+            }
+          ],
+          "skills": [
+            {
+              "id": 201,
+              "name": "BS Attack",
+              "mod": [
+                "Shock"
+              ],
+              "q": 1
+            },
+            {
+              "id": 40,
+              "name": "Dodge",
+              "mod": [
+                "+5"
+              ],
+              "q": 1
+            },
+            {
+              "id": 122,
+              "name": "Number 2",
+              "mod": [],
+              "q": 1
+            },
+            {
+              "id": 58,
+              "name": "Terrain",
+              "mod": [
+                "Total"
+              ],
+              "q": 1
+            },
+            {
+              "id": 213,
+              "name": "Tactical Awareness",
+              "mod": [],
+              "q": 1
+            },
+            {
+              "id": 263,
+              "name": "Jump",
+              "mod": [
+                "7.5"
+              ],
+              "q": 1
+            },
+            {
+              "id": 119,
+              "name": "Lieutenant",
+              "mod": [],
+              "q": 1
+            }
+          ],
+          "equip": [
+            {
+              "id": 169,
+              "name": "TinBot: Firewall",
+              "mod": [
+                "-6"
+              ],
+              "q": 1
+            }
+          ],
+          "primary": {
+            "id": 3,
+            "name": "AP Heavy Machine Gun",
+            "ps": 5,
+            "b": 4,
+            "save": "ARM/2",
+            "count": 1,
+            "ammo": 3,
+            "ap": true,
+            "shock": false,
+            "para": false,
+            "em": false,
+            "bands": [
+              [
+                8,
+                -3
+              ],
+              [
+                16,
+                0
+              ],
+              [
+                32,
+                3
+              ],
+              [
+                48,
+                -3
+              ]
+            ],
+            "key": "hmg"
+          },
+          "ccw": {
+            "id": 6,
+            "name": "AP CC Weapon",
+            "ps": 6,
+            "b": 1,
+            "save": "ARM/2",
+            "count": 1,
+            "ammo": 3,
+            "ap": true,
+            "shock": false,
+            "para": false,
+            "em": false
+          }
+        },
+        {
+          "bs": 13,
+          "cc": 19,
+          "ph": 14,
+          "wip": 13,
+          "arm": 4,
+          "bts": 3,
+          "s": 2,
+          "w": 2,
+          "str": false,
+          "ava": 1,
+          "factionId": 201,
+          "unitId": 130,
+          "groupId": 1,
+          "optionId": 4,
+          "unitName": "DÀOFĚI Tactical Section",
+          "roman": "DÀOFĚI",
+          "name": "盗匪",
+          "points": 52,
+          "swc": 1.5,
+          "type": "HI",
+          "mov": [
+            15,
+            5
+          ],
+          "orders": [
+            {
+              "type": "REGULAR",
+              "list": 1,
+              "total": 1
+            }
+          ],
+          "characteristics": [
+            "Cube",
+            "Regular",
+            "Not Impetuous",
+            "Hackable"
+          ],
+          "weapons": [
+            {
+              "id": 157,
+              "name": "AP Spitfire",
+              "mod": [],
+              "q": 1
+            },
+            {
+              "id": 17,
+              "name": "D-Charges",
+              "mod": [],
+              "q": 1
+            },
+            {
+              "id": 221,
+              "name": "Kobra Pistol",
+              "mod": [
+                "PS=6"
+              ],
+              "q": 1
+            },
+            {
+              "id": 5,
+              "name": "CC Weapon",
+              "mod": [],
+              "q": 1
+            }
+          ],
+          "skills": [
+            {
+              "id": 191,
+              "name": "Surprise Attack",
+              "mod": [
+                "-3"
+              ],
+              "q": 1
+            },
+            {
+              "id": 29,
+              "name": "Camouflage",
+              "mod": [],
+              "q": 1
+            },
+            {
+              "id": 40,
+              "name": "Dodge",
+              "mod": [
+                "+2.5"
+              ],
+              "q": 1
+            },
+            {
+              "id": 47,
+              "name": "Infiltration",
+              "mod": [],
+              "q": 1
+            },
+            {
+              "id": 28,
+              "name": "Mimetism",
+              "mod": [
+                "-3"
+              ],
+              "q": 1
+            },
+            {
+              "id": 164,
+              "name": "Stealth",
+              "mod": [],
+              "q": 1
+            },
+            {
+              "id": 58,
+              "name": "Terrain",
+              "mod": [
+                "Total"
+              ],
+              "q": 1
+            },
+            {
+              "id": 189,
+              "name": "Specialist Operative",
+              "mod": [],
+              "q": 1
+            }
+          ],
+          "equip": [],
+          "primary": {
+            "id": 157,
+            "name": "AP Spitfire",
+            "ps": 6,
+            "b": 4,
+            "save": "ARM/2",
+            "count": 1,
+            "ammo": 3,
+            "ap": true,
+            "shock": false,
+            "para": false,
+            "em": false,
+            "bands": [
+              [
+                8,
+                0
+              ],
+              [
+                24,
+                3
+              ],
+              [
+                32,
+                -3
+              ],
+              [
+                48,
+                -6
+              ]
+            ],
+            "key": "spitfire"
+          },
+          "ccw": {
+            "id": 5,
+            "name": "CC Weapon",
+            "ps": 8,
+            "b": 1,
+            "save": "ARM",
+            "count": 1,
+            "ammo": 2,
+            "ap": false,
+            "shock": false,
+            "para": false,
+            "em": false
+          }
+        },
+        {
+          "bs": 11,
+          "cc": 15,
+          "ph": 10,
+          "wip": 13,
+          "arm": 1,
+          "bts": 0,
+          "s": 2,
+          "w": 1,
+          "str": false,
+          "ava": 255,
+          "factionId": 201,
+          "unitId": 124,
+          "groupId": 1,
+          "optionId": 1,
+          "unitName": "ZHANSHI",
+          "roman": "ZHANSHI",
+          "name": "战士",
+          "points": 10,
+          "swc": 0.0,
+          "type": "LI",
+          "mov": [
+            10,
+            10
+          ],
+          "orders": [
+            {
+              "type": "REGULAR",
+              "list": 1,
+              "total": 1
+            }
+          ],
+          "characteristics": [
+            "Cube",
+            "Regular",
+            "Not Impetuous"
+          ],
+          "weapons": [
+            {
+              "id": 33,
+              "name": "Combi Rifle",
+              "mod": [],
+              "q": 1
+            },
+            {
+              "id": 69,
+              "name": "Pistol",
+              "mod": [],
+              "q": 1
+            },
+            {
+              "id": 5,
+              "name": "CC Weapon",
+              "mod": [],
+              "q": 1
+            }
+          ],
+          "skills": [],
+          "equip": [],
+          "primary": {
+            "id": 33,
+            "name": "Combi Rifle",
+            "ps": 7,
+            "b": 3,
+            "save": "ARM",
+            "count": 1,
+            "ammo": 2,
+            "ap": false,
+            "shock": false,
+            "para": false,
+            "em": false,
+            "bands": [
+              [
+                16,
+                3
+              ],
+              [
+                32,
+                -3
+              ],
+              [
+                48,
+                -6
+              ]
+            ],
+            "key": "combi"
+          },
+          "ccw": {
+            "id": 5,
+            "name": "CC Weapon",
+            "ps": 8,
+            "b": 1,
+            "save": "ARM",
+            "count": 1,
+            "ammo": 2,
+            "ap": false,
+            "shock": false,
+            "para": false,
+            "em": false
+          }
+        },
+        {
+          "bs": 14,
+          "cc": 19,
+          "ph": 14,
+          "wip": 14,
+          "arm": 5,
+          "bts": 6,
+          "s": 2,
+          "w": 2,
+          "str": false,
+          "ava": 1,
+          "factionId": 201,
+          "unitId": 131,
+          "groupId": 1,
+          "optionId": 7,
+          "unitName": "HAC TAO Special Unit",
+          "roman": "HAC TAO",
+          "name": "诡道",
+          "points": 59,
+          "swc": 1.5,
+          "type": "HI",
+          "mov": [
+            15,
+            5
+          ],
+          "orders": [
+            {
+              "type": "REGULAR",
+              "list": 1,
+              "total": 1
+            }
+          ],
+          "characteristics": [
+            "Cube",
+            "Regular",
+            "Not Impetuous",
+            "Hackable"
+          ],
+          "weapons": [
+            {
+              "id": 2,
+              "name": "Heavy Machine Gun",
+              "mod": [],
+              "q": 1
+            },
+            {
+              "id": 65,
+              "name": "Nanopulser",
+              "mod": [],
+              "q": 1
+            },
+            {
+              "id": 69,
+              "name": "Pistol",
+              "mod": [],
+              "q": 1
+            },
+            {
+              "id": 10,
+              "name": "Shock CC Weapon",
+              "mod": [
+                "PS=6"
+              ],
+              "q": 1
+            }
+          ],
+          "skills": [
+            {
+              "id": 191,
+              "name": "Surprise Attack",
+              "mod": [
+                "-3"
+              ],
+              "q": 1
+            },
+            {
+              "id": 29,
+              "name": "Camouflage",
+              "mod": [],
+              "q": 1
+            },
+            {
+              "id": 238,
+              "name": "Hidden Deployment",
+              "mod": [],
+              "q": 1
+            },
+            {
+              "id": 40,
+              "name": "Dodge",
+              "mod": [
+                "+2.5"
+              ],
+              "q": 1
+            },
+            {
+              "id": 28,
+              "name": "Mimetism",
+              "mod": [
+                "-6"
+              ],
+              "q": 1
+            },
+            {
+              "id": 164,
+              "name": "Stealth",
+              "mod": [],
+              "q": 1
+            },
+            {
+              "id": 211,
+              "name": "NCO",
+              "mod": [],
+              "q": 1
+            }
+          ],
+          "equip": [],
+          "primary": {
+            "id": 2,
+            "name": "Heavy Machine Gun",
+            "ps": 5,
+            "b": 4,
+            "save": "ARM",
+            "count": 1,
+            "ammo": 2,
+            "ap": false,
+            "shock": false,
+            "para": false,
+            "em": false,
+            "bands": [
+              [
+                8,
+                -3
+              ],
+              [
+                16,
+                0
+              ],
+              [
+                32,
+                3
+              ],
+              [
+                48,
+                -3
+              ]
+            ],
+            "key": "hmg"
+          },
+          "ccw": {
+            "id": 10,
+            "name": "Shock CC Weapon",
+            "ps": 6,
+            "b": 1,
+            "save": "ARM",
+            "count": 1,
+            "ammo": 8,
+            "ap": false,
+            "shock": true,
+            "para": false,
+            "em": false
+          }
+        },
+        {
+          "bs": 13,
+          "cc": 18,
+          "ph": 11,
+          "wip": 13,
+          "arm": 3,
+          "bts": 3,
+          "s": 2,
+          "w": 1,
+          "str": false,
+          "ava": 1,
+          "factionId": 201,
+          "unitId": 1246,
+          "groupId": 1,
+          "optionId": 3,
+          "unitName": "HǍIDÀO Special Support Group",
+          "roman": "HǍIDÀO",
+          "name": "海盗",
+          "points": 24,
+          "swc": 0.0,
+          "type": "HI",
+          "mov": [
+            10,
+            10
+          ],
+          "orders": [
+            {
+              "type": "REGULAR",
+              "list": 1,
+              "total": 1
+            }
+          ],
+          "characteristics": [
+            "Cube",
+            "Regular",
+            "Not Impetuous",
+            "Hackable"
+          ],
+          "weapons": [
+            {
+              "id": 33,
+              "name": "Combi Rifle",
+              "mod": [],
+              "q": 1
+            },
+            {
+              "id": 17,
+              "name": "D-Charges",
+              "mod": [],
+              "q": 1
+            },
+            {
+              "id": 98,
+              "name": "Breaker Pistol",
+              "mod": [],
+              "q": 1
+            },
+            {
+              "id": 5,
+              "name": "CC Weapon",
+              "mod": [],
+              "q": 1
+            }
+          ],
+          "skills": [
+            {
+              "id": 84,
+              "name": "Courage",
+              "mod": [],
+              "q": 1
+            },
+            {
+              "id": 162,
+              "name": "Immunity",
+              "mod": [
+                "Shock"
+              ],
+              "q": 1
+            },
+            {
+              "id": 86,
+              "name": "No Wound Incapacitation",
+              "mod": [],
+              "q": 1
+            },
+            {
+              "id": 58,
+              "name": "Terrain",
+              "mod": [
+                "Zero-G"
+              ],
+              "q": 1
+            },
+            {
+              "id": 26,
+              "name": "Chain of Command",
+              "mod": [],
+              "q": 1
+            }
+          ],
+          "equip": [],
+          "primary": {
+            "id": 33,
+            "name": "Combi Rifle",
+            "ps": 7,
+            "b": 3,
+            "save": "ARM",
+            "count": 1,
+            "ammo": 2,
+            "ap": false,
+            "shock": false,
+            "para": false,
+            "em": false,
+            "bands": [
+              [
+                16,
+                3
+              ],
+              [
+                32,
+                -3
+              ],
+              [
+                48,
+                -6
+              ]
+            ],
+            "key": "combi"
+          },
+          "ccw": {
+            "id": 5,
+            "name": "CC Weapon",
+            "ps": 8,
+            "b": 1,
+            "save": "ARM",
+            "count": 1,
+            "ammo": 2,
+            "ap": false,
+            "shock": false,
+            "para": false,
+            "em": false
+          }
+        },
+        {
+          "bs": 11,
+          "cc": 15,
+          "ph": 10,
+          "wip": 13,
+          "arm": 1,
+          "bts": 0,
+          "s": 2,
+          "w": 1,
+          "str": false,
+          "ava": 1,
+          "factionId": 201,
+          "unitId": 137,
+          "groupId": 1,
+          "optionId": 1,
+          "unitName": "Zhanshi YĪSHĒNG",
+          "roman": "Zhanshi YĪSHĒNG",
+          "name": "战士医生",
+          "points": 14,
+          "swc": 0.0,
+          "type": "LI",
+          "mov": [
+            10,
+            10
+          ],
+          "orders": [
+            {
+              "type": "REGULAR",
+              "list": 1,
+              "total": 1
+            }
+          ],
+          "characteristics": [
+            "Cube",
+            "Regular",
+            "Not Impetuous"
+          ],
+          "weapons": [
+            {
+              "id": 33,
+              "name": "Combi Rifle",
+              "mod": [],
+              "q": 1
+            },
+            {
+              "id": 69,
+              "name": "Pistol",
+              "mod": [],
+              "q": 1
+            },
+            {
+              "id": 5,
+              "name": "CC Weapon",
+              "mod": [],
+              "q": 1
+            }
+          ],
+          "skills": [
+            {
+              "id": 53,
+              "name": "Doctor",
+              "mod": [],
+              "q": 1
+            }
+          ],
+          "equip": [
+            {
+              "id": 106,
+              "name": "MediKit",
+              "mod": [],
+              "q": 1
+            }
+          ],
+          "primary": {
+            "id": 33,
+            "name": "Combi Rifle",
+            "ps": 7,
+            "b": 3,
+            "save": "ARM",
+            "count": 1,
+            "ammo": 2,
+            "ap": false,
+            "shock": false,
+            "para": false,
+            "em": false,
+            "bands": [
+              [
+                16,
+                3
+              ],
+              [
+                32,
+                -3
+              ],
+              [
+                48,
+                -6
+              ]
+            ],
+            "key": "combi"
+          },
+          "ccw": {
+            "id": 5,
+            "name": "CC Weapon",
+            "ps": 8,
+            "b": 1,
+            "save": "ARM",
+            "count": 1,
+            "ammo": 2,
+            "ap": false,
+            "shock": false,
+            "para": false,
+            "em": false
+          }
+        },
+        {
+          "bs": 12,
+          "cc": 14,
+          "ph": 10,
+          "wip": 13,
+          "arm": 3,
+          "bts": 6,
+          "s": 2,
+          "w": 1,
+          "str": true,
+          "ava": 1,
+          "factionId": 201,
+          "unitId": 1756,
+          "groupId": 1,
+          "optionId": 1,
+          "unitName": "DOKKAEBI Cyberteam",
+          "roman": "DOKKAEBI",
+          "name": "多克比",
+          "points": 23,
+          "swc": 0.5,
+          "type": "HI",
+          "mov": [
+            15,
+            5
+          ],
+          "orders": [
+            {
+              "type": "REGULAR",
+              "list": 1,
+              "total": 1
+            }
+          ],
+          "characteristics": [
+            "Regular",
+            "Not Impetuous",
+            "Hackable"
+          ],
+          "weapons": [
+            {
+              "id": 33,
+              "name": "Combi Rifle",
+              "mod": [],
+              "q": 1
+            },
+            {
+              "id": 154,
+              "name": "Pitcher",
+              "mod": [],
+              "q": 1
+            },
+            {
+              "id": 189,
+              "name": "MULTI Pistol",
+              "mod": [
+                "+1B"
+              ],
+              "q": 1
+            },
+            {
+              "id": 71,
+              "name": "PARA CC Weapon",
+              "mod": [
+                "-6"
+              ],
+              "q": 1
+            }
+          ],
+          "skills": [
+            {
+              "id": 235,
+              "name": "Remote Presence",
+              "mod": [],
+              "q": 1
+            },
+            {
+              "id": 40,
+              "name": "Dodge",
+              "mod": [
+                "+5"
+              ],
+              "q": 1
+            },
+            {
+              "id": 86,
+              "name": "No Wound Incapacitation",
+              "mod": [],
+              "q": 1
+            },
+            {
+              "id": 84,
+              "name": "Courage",
+              "mod": [],
+              "q": 1
+            },
+            {
+              "id": 1000,
+              "name": "Hacker",
+              "mod": [],
+              "q": 1
+            }
+          ],
+          "equip": [
+            {
+              "id": 100,
+              "name": "Hacking Device",
+              "mod": [
+                "UPGRADE: Carbonite (PS=6)"
+              ],
+              "q": 1
+            }
+          ],
+          "primary": {
+            "id": 33,
+            "name": "Combi Rifle",
+            "ps": 7,
+            "b": 3,
+            "save": "ARM",
+            "count": 1,
+            "ammo": 2,
+            "ap": false,
+            "shock": false,
+            "para": false,
+            "em": false,
+            "bands": [
+              [
+                16,
+                3
+              ],
+              [
+                32,
+                -3
+              ],
+              [
+                48,
+                -6
+              ]
+            ],
+            "key": "combi"
+          },
+          "ccw": {
+            "id": 71,
+            "name": "PARA CC Weapon",
+            "ps": null,
+            "b": 1,
+            "save": "PH-6",
+            "count": 1,
+            "ammo": 37,
+            "ap": false,
+            "shock": false,
+            "para": true,
+            "em": false
+          }
+        },
+        {
+          "bs": 12,
+          "cc": 22,
+          "ph": 13,
+          "wip": 13,
+          "arm": 3,
+          "bts": 3,
+          "s": 2,
+          "w": 2,
+          "str": false,
+          "ava": 2,
+          "factionId": 201,
+          "unitId": 1752,
+          "groupId": 1,
+          "optionId": 6,
+          "unitName": "HWARANG CORPS",
+          "roman": "HWARANG",
+          "name": "花郎",
+          "points": 25,
+          "swc": 0.0,
+          "type": "HI",
+          "mov": [
+            15,
+            5
+          ],
+          "orders": [
+            {
+              "type": "REGULAR",
+              "list": 1,
+              "total": 1
+            }
+          ],
+          "characteristics": [
+            "Cube",
+            "Regular",
+            "Hackable"
+          ],
+          "weapons": [
+            {
+              "id": 33,
+              "name": "Combi Rifle",
+              "mod": [
+                "PS=6"
+              ],
+              "q": 1
+            },
+            {
+              "id": 69,
+              "name": "Pistol",
+              "mod": [],
+              "q": 1
+            },
+            {
+              "id": 8,
+              "name": "EXP CC Weapon",
+              "mod": [
+                "PS=5"
+              ],
+              "q": 1
+            }
+          ],
+          "skills": [
+            {
+              "id": 250,
+              "name": "Frenzy",
+              "mod": [],
+              "q": 1
+            },
+            {
+              "id": 21,
+              "name": "Martial Arts L3",
+              "mod": [],
+              "q": 1
+            },
+            {
+              "id": 84,
+              "name": "Courage",
+              "mod": [],
+              "q": 1
+            },
+            {
+              "id": 40,
+              "name": "Dodge",
+              "mod": [
+                "+5"
+              ],
+              "q": 1
+            },
+            {
+              "id": 164,
+              "name": "Stealth",
+              "mod": [],
+              "q": 1
+            },
+            {
+              "id": 162,
+              "name": "Immunity",
+              "mod": [
+                "Critical"
+              ],
+              "q": 1
+            },
+            {
+              "id": 262,
+              "name": "Combat Instinct",
+              "mod": [],
+              "q": 1
+            },
+            {
+              "id": 201,
+              "name": "BS Attack",
+              "mod": [
+                "-3"
+              ],
+              "q": 1
+            }
+          ],
+          "equip": [
+            {
+              "id": 183,
+              "name": "Albedo",
+              "mod": [
+                "-3"
+              ],
+              "q": 1
+            }
+          ],
+          "primary": {
+            "id": 33,
+            "name": "Combi Rifle",
+            "ps": 6,
+            "b": 3,
+            "save": "ARM",
+            "count": 1,
+            "ammo": 2,
+            "ap": false,
+            "shock": false,
+            "para": false,
+            "em": false,
+            "bands": [
+              [
+                16,
+                3
+              ],
+              [
+                32,
+                -3
+              ],
+              [
+                48,
+                -6
+              ]
+            ],
+            "key": "combi"
+          },
+          "ccw": {
+            "id": 8,
+            "name": "EXP CC Weapon",
+            "ps": 5,
+            "b": 1,
+            "save": "ARM",
+            "count": 3,
+            "ammo": 6,
+            "ap": false,
+            "shock": false,
+            "para": false,
+            "em": false
+          }
+        },
+        {
+          "bs": 13,
+          "cc": 17,
+          "ph": 11,
+          "wip": 13,
+          "arm": 3,
+          "bts": 3,
+          "s": 2,
+          "w": 1,
+          "str": false,
+          "ava": 2,
+          "factionId": 201,
+          "unitId": 1840,
+          "groupId": 1,
+          "optionId": 1,
+          "unitName": "SILVER SNAKES, YÍN-SHÉ Unit",
+          "roman": "YÍN-SHÉ",
+          "name": "银蛇",
+          "points": 22,
+          "swc": 0.0,
+          "type": "MI",
+          "mov": [
+            10,
+            10
+          ],
+          "orders": [
+            {
+              "type": "REGULAR",
+              "list": 1,
+              "total": 1
+            }
+          ],
+          "characteristics": [
+            "Cube",
+            "Regular",
+            "Not Impetuous"
+          ],
+          "weapons": [
+            {
+              "id": 33,
+              "name": "Combi Rifle",
+              "mod": [],
+              "q": 1
+            },
+            {
+              "id": 213,
+              "name": "E/M Carbine",
+              "mod": [],
+              "q": 1
+            },
+            {
+              "id": 68,
+              "name": "Panzerfaust",
+              "mod": [],
+              "q": 1
+            },
+            {
+              "id": 212,
+              "name": "Boarding Pistol",
+              "mod": [],
+              "q": 1
+            },
+            {
+              "id": 5,
+              "name": "CC Weapon",
+              "mod": [],
+              "q": 1
+            }
+          ],
+          "skills": [
+            {
+              "id": 84,
+              "name": "Courage",
+              "mod": [],
+              "q": 1
+            },
+            {
+              "id": 164,
+              "name": "Stealth",
+              "mod": [],
+              "q": 1
+            },
+            {
+              "id": 58,
+              "name": "Terrain",
+              "mod": [
+                "Total"
+              ],
+              "q": 1
+            }
+          ],
+          "equip": [
+            {
+              "id": 183,
+              "name": "Albedo",
+              "mod": [
+                "-6"
+              ],
+              "q": 1
+            }
+          ],
+          "primary": {
+            "id": 33,
+            "name": "Combi Rifle",
+            "ps": 7,
+            "b": 3,
+            "save": "ARM",
+            "count": 1,
+            "ammo": 2,
+            "ap": false,
+            "shock": false,
+            "para": false,
+            "em": false,
+            "bands": [
+              [
+                16,
+                3
+              ],
+              [
+                32,
+                -3
+              ],
+              [
+                48,
+                -6
+              ]
+            ],
+            "key": "combi"
+          },
+          "ccw": {
+            "id": 5,
+            "name": "CC Weapon",
+            "ps": 8,
+            "b": 1,
+            "save": "ARM",
+            "count": 1,
+            "ammo": 2,
+            "ap": false,
+            "shock": false,
+            "para": false,
+            "em": false
+          }
+        },
+        {
+          "bs": 12,
+          "cc": 18,
+          "ph": 10,
+          "wip": 13,
+          "arm": 1,
+          "bts": 6,
+          "s": 2,
+          "w": 1,
+          "str": false,
+          "ava": 1,
+          "factionId": 201,
+          "unitId": 125,
+          "groupId": 1,
+          "optionId": 1,
+          "unitName": "ZHÀNYĪNG Imperial Agents",
+          "roman": "ZHÀNYING",
+          "name": "鹰阶",
+          "points": 26,
+          "swc": 1.0,
+          "type": "LI",
+          "mov": [
+            10,
+            10
+          ],
+          "orders": [
+            {
+              "type": "REGULAR",
+              "list": 1,
+              "total": 1
+            }
+          ],
+          "characteristics": [
+            "Cube",
+            "Regular",
+            "Not Impetuous"
+          ],
+          "weapons": [
+            {
+              "id": 2,
+              "name": "Heavy Machine Gun",
+              "mod": [],
+              "q": 1
+            },
+            {
+              "id": 212,
+              "name": "Boarding Pistol",
+              "mod": [],
+              "q": 1
+            },
+            {
+              "id": 71,
+              "name": "PARA CC Weapon",
+              "mod": [
+                "-6"
+              ],
+              "q": 1
+            }
+          ],
+          "skills": [
+            {
+              "id": 40,
+              "name": "Dodge",
+              "mod": [
+                "+2.5"
+              ],
+              "q": 1
+            },
+            {
+              "id": 162,
+              "name": "Immunity",
+              "mod": [
+                "BTS"
+              ],
+              "q": 1
+            },
+            {
+              "id": 67,
+              "name": "Sixth Sense",
+              "mod": [],
+              "q": 1
+            }
+          ],
+          "equip": [],
+          "primary": {
+            "id": 2,
+            "name": "Heavy Machine Gun",
+            "ps": 5,
+            "b": 4,
+            "save": "ARM",
+            "count": 1,
+            "ammo": 2,
+            "ap": false,
+            "shock": false,
+            "para": false,
+            "em": false,
+            "bands": [
+              [
+                8,
+                -3
+              ],
+              [
+                16,
+                0
+              ],
+              [
+                32,
+                3
+              ],
+              [
+                48,
+                -3
+              ]
+            ],
+            "key": "hmg"
+          },
+          "ccw": {
+            "id": 71,
+            "name": "PARA CC Weapon",
+            "ps": null,
+            "b": 1,
+            "save": "PH-6",
+            "count": 1,
+            "ammo": 37,
+            "ap": false,
+            "shock": false,
+            "para": true,
+            "em": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "泛大洋 · 骑士团",
+      "factionId": 103,
+      "source": "https://api.corvusbelli.com/army/units/en/103",
+      "version": "7.26351.308",
+      "units": [
+        {
+          "bs": 14,
+          "cc": 22,
+          "ph": 14,
+          "wip": 13,
+          "arm": 4,
+          "bts": 6,
+          "s": 2,
+          "w": 2,
+          "str": false,
+          "ava": 5,
+          "factionId": 103,
+          "unitId": 6,
+          "groupId": 1,
+          "optionId": 3,
+          "unitName": "Holy Order of HOSPITALLER KNIGHTS of Saint John of Skovorodino",
+          "roman": "KNIGHT HOSPITALLER FTO",
+          "name": "医院骑士",
+          "points": 32,
+          "swc": 1.5,
+          "type": "HI",
+          "mov": [
+            10,
+            10
+          ],
+          "orders": [
+            {
+              "type": "REGULAR",
+              "list": 1,
+              "total": 1
+            }
+          ],
+          "characteristics": [
+            "Cube",
+            "Regular",
+            "Hackable"
+          ],
+          "weapons": [
+            {
+              "id": 2,
+              "name": "Heavy Machine Gun",
+              "mod": [],
+              "q": 1
+            },
+            {
+              "id": 69,
+              "name": "Pistol",
+              "mod": [],
+              "q": 1
+            },
+            {
+              "id": 11,
+              "name": "DA CC Weapon",
+              "mod": [
+                "PS=5"
+              ],
+              "q": 1
+            }
+          ],
+          "skills": [
+            {
+              "id": 20,
+              "name": "Martial Arts L2",
+              "mod": [],
+              "q": 1
+            },
+            {
+              "id": 164,
+              "name": "Stealth",
+              "mod": [],
+              "q": 1
+            },
+            {
+              "id": 83,
+              "name": "Religious Troop",
+              "mod": [],
+              "q": 1
+            },
+            {
+              "id": 250,
+              "name": "Frenzy",
+              "mod": [],
+              "q": 1
+            }
+          ],
+          "equip": [],
+          "primary": {
+            "id": 2,
+            "name": "Heavy Machine Gun",
+            "ps": 5,
+            "b": 4,
+            "save": "ARM",
+            "count": 1,
+            "ammo": 2,
+            "ap": false,
+            "shock": false,
+            "para": false,
+            "em": false,
+            "bands": [
+              [
+                8,
+                -3
+              ],
+              [
+                16,
+                0
+              ],
+              [
+                32,
+                3
+              ],
+              [
+                48,
+                -3
+              ]
+            ],
+            "key": "hmg"
+          },
+          "ccw": {
+            "id": 11,
+            "name": "DA CC Weapon",
+            "ps": 5,
+            "b": 1,
+            "save": "ARM",
+            "count": 2,
+            "ammo": 9,
+            "ap": false,
+            "shock": false,
+            "para": false,
+            "em": false
+          }
+        },
+        {
+          "bs": 14,
+          "cc": 23,
+          "ph": 13,
+          "wip": 13,
+          "arm": 4,
+          "bts": 3,
+          "s": 2,
+          "w": 2,
+          "str": false,
+          "ava": 3,
+          "factionId": 103,
+          "unitId": 27,
+          "groupId": 1,
+          "optionId": 5,
+          "unitName": "Sacred Military Order of KNIGHTS OF SANTIAGO",
+          "roman": "KNIGHT OF SANTIAGO FTO",
+          "name": "圣地亚哥骑士",
+          "points": 33,
+          "swc": 0.0,
+          "type": "HI",
+          "mov": [
+            15,
+            5
+          ],
+          "orders": [
+            {
+              "type": "REGULAR",
+              "list": 1,
+              "total": 1
+            },
+            {
+              "type": "LIEUTENANT",
+              "list": 0,
+              "total": 1
+            }
+          ],
+          "characteristics": [
+            "Cube",
+            "Regular",
+            "Hackable"
+          ],
+          "weapons": [
+            {
+              "id": 74,
+              "name": "Spitfire",
+              "mod": [],
+              "q": 1
+            },
+            {
+              "id": 47,
+              "name": "E/M Grenades",
+              "mod": [],
+              "q": 1
+            },
+            {
+              "id": 17,
+              "name": "D-Charges",
+              "mod": [],
+              "q": 1
+            },
+            {
+              "id": 212,
+              "name": "Boarding Pistol",
+              "mod": [],
+              "q": 1
+            },
+            {
+              "id": 11,
+              "name": "DA CC Weapon",
+              "mod": [
+                "PS=6"
+              ],
+              "q": 1
+            }
+          ],
+          "skills": [
+            {
+              "id": 250,
+              "name": "Frenzy",
+              "mod": [],
+              "q": 1
+            },
+            {
+              "id": 19,
+              "name": "Martial Arts L1",
+              "mod": [],
+              "q": 1
+            },
+            {
+              "id": 40,
+              "name": "Dodge",
+              "mod": [
+                "+2.5"
+              ],
+              "q": 1
+            },
+            {
+              "id": 189,
+              "name": "Specialist Operative",
+              "mod": [],
+              "q": 1
+            },
+            {
+              "id": 164,
+              "name": "Stealth",
+              "mod": [],
+              "q": 1
+            },
+            {
+              "id": 58,
+              "name": "Terrain",
+              "mod": [
+                "Zero-G"
+              ],
+              "q": 1
+            },
+            {
+              "id": 83,
+              "name": "Religious Troop",
+              "mod": [],
+              "q": 1
+            },
+            {
+              "id": 119,
+              "name": "Lieutenant",
+              "mod": [],
+              "q": 1
+            }
+          ],
+          "equip": [
+            {
+              "id": 113,
+              "name": "360º Visor",
+              "mod": [],
+              "q": 1
+            }
+          ],
+          "primary": {
+            "id": 74,
+            "name": "Spitfire",
+            "ps": 6,
+            "b": 4,
+            "save": "ARM",
+            "count": 1,
+            "ammo": 2,
+            "ap": false,
+            "shock": false,
+            "para": false,
+            "em": false,
+            "bands": [
+              [
+                8,
+                0
+              ],
+              [
+                24,
+                3
+              ],
+              [
+                32,
+                -3
+              ],
+              [
+                48,
+                -6
+              ]
+            ],
+            "key": "spitfire"
+          },
+          "ccw": {
+            "id": 11,
+            "name": "DA CC Weapon",
+            "ps": 6,
+            "b": 1,
+            "save": "ARM",
+            "count": 2,
+            "ammo": 9,
+            "ap": false,
+            "shock": false,
+            "para": false,
+            "em": false
+          }
+        },
+        {
+          "bs": 12,
+          "cc": 15,
+          "ph": 10,
+          "wip": 12,
+          "arm": 1,
+          "bts": 0,
+          "s": 2,
+          "w": 1,
+          "str": false,
+          "ava": 255,
+          "factionId": 103,
+          "unitId": 1560,
+          "groupId": 1,
+          "optionId": 1,
+          "unitName": "COADJUTOR CROSIERS, Military Order Infantry",
+          "roman": "CROSIER",
+          "name": "持杖廷卫",
+          "points": 11,
+          "swc": 0.0,
+          "type": "LI",
+          "mov": [
+            10,
+            10
+          ],
+          "orders": [
+            {
+              "type": "REGULAR",
+              "list": 1,
+              "total": 1
+            }
+          ],
+          "characteristics": [
+            "Cube",
+            "Regular",
+            "Not Impetuous"
+          ],
+          "weapons": [
+            {
+              "id": 33,
+              "name": "Combi Rifle",
+              "mod": [],
+              "q": 1
+            },
+            {
+              "id": 69,
+              "name": "Pistol",
+              "mod": [],
+              "q": 1
+            },
+            {
+              "id": 5,
+              "name": "CC Weapon",
+              "mod": [],
+              "q": 1
+            }
+          ],
+          "skills": [
+            {
+              "id": 83,
+              "name": "Religious Troop",
+              "mod": [],
+              "q": 1
+            }
+          ],
+          "equip": [],
+          "primary": {
+            "id": 33,
+            "name": "Combi Rifle",
+            "ps": 7,
+            "b": 3,
+            "save": "ARM",
+            "count": 1,
+            "ammo": 2,
+            "ap": false,
+            "shock": false,
+            "para": false,
+            "em": false,
+            "bands": [
+              [
+                16,
+                3
+              ],
+              [
+                32,
+                -3
+              ],
+              [
+                48,
+                -6
+              ]
+            ],
+            "key": "combi"
+          },
+          "ccw": {
+            "id": 5,
+            "name": "CC Weapon",
+            "ps": 8,
+            "b": 1,
+            "save": "ARM",
+            "count": 1,
+            "ammo": 2,
+            "ap": false,
+            "shock": false,
+            "para": false,
+            "em": false
+          }
+        },
+        {
+          "bs": 14,
+          "cc": 23,
+          "ph": 14,
+          "wip": 13,
+          "arm": 5,
+          "bts": 9,
+          "s": 2,
+          "w": 2,
+          "str": false,
+          "ava": 2,
+          "factionId": 103,
+          "unitId": 1489,
+          "groupId": 1,
+          "optionId": 8,
+          "unitName": "KNIGHT OF JUSTICE (KOJ) of Military Order",
+          "roman": "KNIGHT OF JUSTICE",
+          "name": "审判骑士",
+          "points": 45,
+          "swc": 1.0,
+          "type": "HI",
+          "mov": [
+            15,
+            5
+          ],
+          "orders": [
+            {
+              "type": "REGULAR",
+              "list": 1,
+              "total": 1
+            }
+          ],
+          "characteristics": [
+            "Cube",
+            "Regular",
+            "Not Impetuous",
+            "Hackable"
+          ],
+          "weapons": [
+            {
+              "id": 74,
+              "name": "Spitfire",
+              "mod": [],
+              "q": 1
+            },
+            {
+              "id": 17,
+              "name": "D-Charges",
+              "mod": [],
+              "q": 1
+            },
+            {
+              "id": 107,
+              "name": "Heavy Pistol",
+              "mod": [],
+              "q": 1
+            },
+            {
+              "id": 11,
+              "name": "DA CC Weapon",
+              "mod": [
+                "PS=5"
+              ],
+              "q": 1
+            }
+          ],
+          "skills": [
+            {
+              "id": 20,
+              "name": "Martial Arts L2",
+              "mod": [],
+              "q": 1
+            },
+            {
+              "id": 164,
+              "name": "Stealth",
+              "mod": [],
+              "q": 1
+            },
+            {
+              "id": 58,
+              "name": "Terrain",
+              "mod": [
+                "Mountain"
+              ],
+              "q": 1
+            },
+            {
+              "id": 83,
+              "name": "Religious Troop",
+              "mod": [],
+              "q": 1
+            },
+            {
+              "id": 122,
+              "name": "Number 2",
+              "mod": [],
+              "q": 1
+            },
+            {
+              "id": 161,
+              "name": "Forward Deployment",
+              "mod": [
+                "+10"
+              ],
+              "q": 1
+            }
+          ],
+          "equip": [],
+          "primary": {
+            "id": 74,
+            "name": "Spitfire",
+            "ps": 6,
+            "b": 4,
+            "save": "ARM",
+            "count": 1,
+            "ammo": 2,
+            "ap": false,
+            "shock": false,
+            "para": false,
+            "em": false,
+            "bands": [
+              [
+                8,
+                0
+              ],
+              [
+                24,
+                3
+              ],
+              [
+                32,
+                -3
+              ],
+              [
+                48,
+                -6
+              ]
+            ],
+            "key": "spitfire"
+          },
+          "ccw": {
+            "id": 11,
+            "name": "DA CC Weapon",
+            "ps": 5,
+            "b": 1,
+            "save": "ARM",
+            "count": 2,
+            "ammo": 9,
+            "ap": false,
+            "shock": false,
+            "para": false,
+            "em": false
+          }
+        },
+        {
+          "bs": 14,
+          "cc": 22,
+          "ph": 14,
+          "wip": 13,
+          "arm": 5,
+          "bts": 6,
+          "s": 2,
+          "w": 2,
+          "str": false,
+          "ava": 1,
+          "factionId": 103,
+          "unitId": 1815,
+          "groupId": 1,
+          "optionId": 3,
+          "unitName": "Team CRUX FATHER-KNIGHTS",
+          "roman": "CRUX KNIGHT",
+          "name": "十字架骑士",
+          "points": 54,
+          "swc": 0.0,
+          "type": "HI",
+          "mov": [
+            15,
+            5
+          ],
+          "orders": [
+            {
+              "type": "REGULAR",
+              "list": 1,
+              "total": 1
+            }
+          ],
+          "characteristics": [
+            "Cube",
+            "Regular",
+            "Not Impetuous",
+            "Hackable"
+          ],
+          "weapons": [
+            {
+              "id": 169,
+              "name": "MULTI Marksman Rifle",
+              "mod": [
+                "PS=5"
+              ],
+              "q": 1
+            },
+            {
+              "id": 17,
+              "name": "D-Charges",
+              "mod": [],
+              "q": 1
+            },
+            {
+              "id": 20,
+              "name": "Crazykoala",
+              "mod": [],
+              "q": 1
+            },
+            {
+              "id": 189,
+              "name": "MULTI Pistol",
+              "mod": [],
+              "q": 1
+            },
+            {
+              "id": 11,
+              "name": "DA CC Weapon",
+              "mod": [
+                "PS=5"
+              ],
+              "q": 1
+            }
+          ],
+          "skills": [
+            {
+              "id": 20,
+              "name": "Martial Arts L2",
+              "mod": [],
+              "q": 1
+            },
+            {
+              "id": 201,
+              "name": "BS Attack",
+              "mod": [
+                "+1SD"
+              ],
+              "q": 1
+            },
+            {
+              "id": 24,
+              "name": "Berserk",
+              "mod": [],
+              "q": 1
+            },
+            {
+              "id": 39,
+              "name": "Natural Born Warrior",
+              "mod": [],
+              "q": 1
+            },
+            {
+              "id": 189,
+              "name": "Specialist Operative",
+              "mod": [],
+              "q": 1
+            },
+            {
+              "id": 164,
+              "name": "Stealth",
+              "mod": [],
+              "q": 1
+            },
+            {
+              "id": 83,
+              "name": "Religious Troop",
+              "mod": [],
+              "q": 1
+            },
+            {
+              "id": 161,
+              "name": "Forward Deployment",
+              "mod": [
+                "+20"
+              ],
+              "q": 1
+            }
+          ],
+          "equip": [
+            {
+              "id": 183,
+              "name": "Albedo",
+              "mod": [
+                "-6"
+              ],
+              "q": 1
+            }
+          ],
+          "primary": {
+            "id": 169,
+            "name": "MULTI Marksman Rifle",
+            "ps": 5,
+            "b": 3,
+            "save": "ARM/2",
+            "count": 1,
+            "ammo": 3,
+            "ap": true,
+            "shock": false,
+            "para": false,
+            "em": false,
+            "bands": [
+              [
+                8,
+                -3
+              ],
+              [
+                24,
+                3
+              ],
+              [
+                40,
+                -3
+              ],
+              [
+                48,
+                -6
+              ]
+            ],
+            "key": "marksman"
+          },
+          "ccw": {
+            "id": 11,
+            "name": "DA CC Weapon",
+            "ps": 5,
+            "b": 1,
+            "save": "ARM",
+            "count": 2,
+            "ammo": 9,
+            "ap": false,
+            "shock": false,
+            "para": false,
+            "em": false
+          }
+        },
+        {
+          "bs": 13,
+          "cc": 21,
+          "ph": 11,
+          "wip": 13,
+          "arm": 2,
+          "bts": 3,
+          "s": 2,
+          "w": 1,
+          "str": false,
+          "ava": 3,
+          "factionId": 103,
+          "unitId": 1487,
+          "groupId": 1,
+          "optionId": 1,
+          "unitName": "INFIRMARERS of Saint Lazarus",
+          "roman": "INFIRMARER",
+          "name": "医疗骑士",
+          "points": 20,
+          "swc": 0.0,
+          "type": "MI",
+          "mov": [
+            15,
+            5
+          ],
+          "orders": [
+            {
+              "type": "REGULAR",
+              "list": 1,
+              "total": 1
+            }
+          ],
+          "characteristics": [
+            "Cube",
+            "Regular",
+            "Not Impetuous"
+          ],
+          "weapons": [
+            {
+              "id": 33,
+              "name": "Combi Rifle",
+              "mod": [],
+              "q": 1
+            },
+            {
+              "id": 212,
+              "name": "Boarding Pistol",
+              "mod": [],
+              "q": 1
+            },
+            {
+              "id": 10,
+              "name": "Shock CC Weapon",
+              "mod": [
+                "PS=7"
+              ],
+              "q": 1
+            }
+          ],
+          "skills": [
+            {
+              "id": 19,
+              "name": "Martial Arts L1",
+              "mod": [],
+              "q": 1
+            },
+            {
+              "id": 40,
+              "name": "Dodge",
+              "mod": [
+                "+2.5"
+              ],
+              "q": 1
+            },
+            {
+              "id": 53,
+              "name": "Doctor",
+              "mod": [],
+              "q": 1
+            },
+            {
+              "id": 83,
+              "name": "Religious Troop",
+              "mod": [],
+              "q": 1
+            },
+            {
+              "id": 164,
+              "name": "Stealth",
+              "mod": [],
+              "q": 1
+            },
+            {
+              "id": 58,
+              "name": "Terrain",
+              "mod": [
+                "Total"
+              ],
+              "q": 1
+            }
+          ],
+          "equip": [
+            {
+              "id": 106,
+              "name": "MediKit",
+              "mod": [],
+              "q": 1
+            }
+          ],
+          "primary": {
+            "id": 33,
+            "name": "Combi Rifle",
+            "ps": 7,
+            "b": 3,
+            "save": "ARM",
+            "count": 1,
+            "ammo": 2,
+            "ap": false,
+            "shock": false,
+            "para": false,
+            "em": false,
+            "bands": [
+              [
+                16,
+                3
+              ],
+              [
+                32,
+                -3
+              ],
+              [
+                48,
+                -6
+              ]
+            ],
+            "key": "combi"
+          },
+          "ccw": {
+            "id": 10,
+            "name": "Shock CC Weapon",
+            "ps": 7,
+            "b": 1,
+            "save": "ARM",
+            "count": 1,
+            "ammo": 8,
+            "ap": false,
+            "shock": true,
+            "para": false,
+            "em": false
+          }
+        },
+        {
+          "bs": 13,
+          "cc": 19,
+          "ph": 11,
+          "wip": 13,
+          "arm": 2,
+          "bts": 3,
+          "s": 2,
+          "w": 1,
+          "str": false,
+          "ava": 2,
+          "factionId": 103,
+          "unitId": 771,
+          "groupId": 1,
+          "optionId": 3,
+          "unitName": "PanOceanian BLACK FRIARS",
+          "roman": "BLACK FRIAR",
+          "name": "黑衣修士",
+          "points": 27,
+          "swc": 0.0,
+          "type": "MI",
+          "mov": [
+            10,
+            10
+          ],
+          "orders": [
+            {
+              "type": "REGULAR",
+              "list": 1,
+              "total": 1
+            }
+          ],
+          "characteristics": [
+            "Cube",
+            "Regular",
+            "Not Impetuous"
+          ],
+          "weapons": [
+            {
+              "id": 41,
+              "name": "MULTI Rifle",
+              "mod": [],
+              "q": 1
+            },
+            {
+              "id": 65,
+              "name": "Nanopulser",
+              "mod": [],
+              "q": 1
+            },
+            {
+              "id": 96,
+              "name": "Drop Bears",
+              "mod": [],
+              "q": 1
+            },
+            {
+              "id": 69,
+              "name": "Pistol",
+              "mod": [],
+              "q": 1
+            },
+            {
+              "id": 5,
+              "name": "CC Weapon",
+              "mod": [],
+              "q": 1
+            }
+          ],
+          "skills": [
+            {
+              "id": 83,
+              "name": "Religious Troop",
+              "mod": [],
+              "q": 1
+            },
+            {
+              "id": 262,
+              "name": "Combat Instinct",
+              "mod": [],
+              "q": 1
+            },
+            {
+              "id": 131,
+              "name": "Discover",
+              "mod": [
+                "+3"
+              ],
+              "q": 1
+            }
+          ],
+          "equip": [
+            {
+              "id": 183,
+              "name": "Albedo",
+              "mod": [
+                "-6"
+              ],
+              "q": 1
+            },
+            {
+              "id": 115,
+              "name": "Multispectral Visor L2",
+              "mod": [],
+              "q": 1
+            },
+            {
+              "id": 184,
+              "name": "Biometric Visor",
+              "mod": [],
+              "q": 1
+            }
+          ],
+          "primary": {
+            "id": 41,
+            "name": "MULTI Rifle",
+            "ps": 7,
+            "b": 3,
+            "save": "ARM/2",
+            "count": 1,
+            "ammo": 3,
+            "ap": true,
+            "shock": false,
+            "para": false,
+            "em": false,
+            "bands": [
+              [
+                16,
+                3
+              ],
+              [
+                32,
+                -3
+              ],
+              [
+                48,
+                -6
+              ]
+            ],
+            "key": "multi"
+          },
+          "ccw": {
+            "id": 5,
+            "name": "CC Weapon",
+            "ps": 8,
+            "b": 1,
+            "save": "ARM",
+            "count": 1,
+            "ammo": 2,
+            "ap": false,
+            "shock": false,
+            "para": false,
+            "em": false
+          }
+        },
+        {
+          "bs": 13,
+          "cc": 22,
+          "ph": 14,
+          "wip": 13,
+          "arm": 3,
+          "bts": 3,
+          "s": 2,
+          "w": 2,
+          "str": false,
+          "ava": 3,
+          "factionId": 103,
+          "unitId": 30,
+          "groupId": 1,
+          "optionId": 6,
+          "unitName": "Sacred Military Order of TEUTONIC KNIGHTS",
+          "roman": "TEUTONIC KNIGHT",
+          "name": "条顿骑士",
+          "points": 29,
+          "swc": 1.5,
+          "type": "HI",
+          "mov": [
+            15,
+            5
+          ],
+          "orders": [
+            {
+              "type": "REGULAR",
+              "list": 1,
+              "total": 1
+            },
+            {
+              "type": "IMPETUOUS",
+              "list": 1,
+              "total": 1
+            }
+          ],
+          "characteristics": [
+            "No Cube",
+            "Regular",
+            "Impetuous",
+            "Hackable"
+          ],
+          "weapons": [
+            {
+              "id": 74,
+              "name": "Spitfire",
+              "mod": [],
+              "q": 1
+            },
+            {
+              "id": 69,
+              "name": "Pistol",
+              "mod": [],
+              "q": 1
+            },
+            {
+              "id": 11,
+              "name": "DA CC Weapon",
+              "mod": [
+                "PS=5"
+              ],
+              "q": 1
+            }
+          ],
+          "skills": [
+            {
+              "id": 20,
+              "name": "Martial Arts L2",
+              "mod": [],
+              "q": 1
+            },
+            {
+              "id": 268,
+              "name": "Limited Cover",
+              "mod": [],
+              "q": 1
+            },
+            {
+              "id": 40,
+              "name": "Dodge",
+              "mod": [
+                "+3"
+              ],
+              "q": 1
+            },
+            {
+              "id": 40,
+              "name": "Dodge",
+              "mod": [
+                "+2.5"
+              ],
+              "q": 1
+            },
+            {
+              "id": 58,
+              "name": "Terrain",
+              "mod": [
+                "Jungle"
+              ],
+              "q": 1
+            },
+            {
+              "id": 83,
+              "name": "Religious Troop",
+              "mod": [],
+              "q": 1
+            },
+            {
+              "id": 256,
+              "name": "Impetuous",
+              "mod": [],
+              "q": 1
+            },
+            {
+              "id": 211,
+              "name": "NCO",
+              "mod": [],
+              "q": 1
+            }
+          ],
+          "equip": [
+            {
+              "id": 117,
+              "name": "X Visor",
+              "mod": [],
+              "q": 1
+            }
+          ],
+          "primary": {
+            "id": 74,
+            "name": "Spitfire",
+            "ps": 6,
+            "b": 4,
+            "save": "ARM",
+            "count": 1,
+            "ammo": 2,
+            "ap": false,
+            "shock": false,
+            "para": false,
+            "em": false,
+            "bands": [
+              [
+                8,
+                0
+              ],
+              [
+                24,
+                3
+              ],
+              [
+                32,
+                -3
+              ],
+              [
+                48,
+                -6
+              ]
+            ],
+            "key": "spitfire"
+          },
+          "ccw": {
+            "id": 11,
+            "name": "DA CC Weapon",
+            "ps": 5,
+            "b": 1,
+            "save": "ARM",
+            "count": 2,
+            "ammo": 9,
+            "ap": false,
+            "shock": false,
+            "para": false,
+            "em": false
+          }
+        },
+        {
+          "bs": 13,
+          "cc": 21,
+          "ph": 11,
+          "wip": 13,
+          "arm": 3,
+          "bts": 3,
+          "s": 2,
+          "w": 1,
+          "str": false,
+          "ava": 3,
+          "factionId": 103,
+          "unitId": 43,
+          "groupId": 1,
+          "optionId": 5,
+          "unitName": "CRUSADER BRETHREN",
+          "roman": "CRUSADER",
+          "name": "十字军",
+          "points": 31,
+          "swc": 1.5,
+          "type": "MI",
+          "mov": [
+            10,
+            10
+          ],
+          "orders": [
+            {
+              "type": "REGULAR",
+              "list": 1,
+              "total": 1
+            }
+          ],
+          "characteristics": [
+            "Cube",
+            "Regular",
+            "Not Impetuous"
+          ],
+          "weapons": [
+            {
+              "id": 74,
+              "name": "Spitfire",
+              "mod": [],
+              "q": 1
+            },
+            {
+              "id": 69,
+              "name": "Pistol",
+              "mod": [],
+              "q": 1
+            },
+            {
+              "id": 7,
+              "name": "E/M CC Weapon",
+              "mod": [
+                "PS=7"
+              ],
+              "q": 1
+            }
+          ],
+          "skills": [
+            {
+              "id": 20,
+              "name": "Martial Arts L2",
+              "mod": [],
+              "q": 1
+            },
+            {
+              "id": 33,
+              "name": "Parachutist",
+              "mod": [],
+              "q": 1
+            },
+            {
+              "id": 35,
+              "name": "Combat Jump",
+              "mod": [],
+              "q": 1
+            },
+            {
+              "id": 74,
+              "name": "Super-Jump",
+              "mod": [
+                "Jet Propulsion"
+              ],
+              "q": 1
+            },
+            {
+              "id": 58,
+              "name": "Terrain",
+              "mod": [
+                "Zero-G"
+              ],
+              "q": 1
+            },
+            {
+              "id": 83,
+              "name": "Religious Troop",
+              "mod": [],
+              "q": 1
+            },
+            {
+              "id": 24,
+              "name": "Berserk",
+              "mod": [],
+              "q": 1
+            }
+          ],
+          "equip": [],
+          "primary": {
+            "id": 74,
+            "name": "Spitfire",
+            "ps": 6,
+            "b": 4,
+            "save": "ARM",
+            "count": 1,
+            "ammo": 2,
+            "ap": false,
+            "shock": false,
+            "para": false,
+            "em": false,
+            "bands": [
+              [
+                8,
+                0
+              ],
+              [
+                24,
+                3
+              ],
+              [
+                32,
+                -3
+              ],
+              [
+                48,
+                -6
+              ]
+            ],
+            "key": "spitfire"
+          },
+          "ccw": {
+            "id": 7,
+            "name": "E/M CC Weapon",
+            "ps": 7,
+            "b": 1,
+            "save": "BTS/2",
+            "count": 2,
+            "ammo": 5,
+            "ap": false,
+            "shock": false,
+            "para": false,
+            "em": true
+          }
+        },
+        {
+          "bs": 12,
+          "cc": 18,
+          "ph": 10,
+          "wip": 13,
+          "arm": 1,
+          "bts": 3,
+          "s": 2,
+          "w": 1,
+          "str": false,
+          "ava": 4,
+          "factionId": 103,
+          "unitId": 24,
+          "groupId": 1,
+          "optionId": 5,
+          "unitName": "ORDER SERGEANTS",
+          "roman": "ORDER SERGEANT FTO",
+          "name": "骑士团军士",
+          "points": 18,
+          "swc": 0.5,
+          "type": "LI",
+          "mov": [
+            10,
+            10
+          ],
+          "orders": [
+            {
+              "type": "REGULAR",
+              "list": 1,
+              "total": 1
+            }
+          ],
+          "characteristics": [
+            "Cube",
+            "Regular",
+            "Not Impetuous"
+          ],
+          "weapons": [
+            {
+              "id": 33,
+              "name": "Combi Rifle",
+              "mod": [],
+              "q": 1
+            },
+            {
+              "id": 69,
+              "name": "Pistol",
+              "mod": [],
+              "q": 1
+            },
+            {
+              "id": 5,
+              "name": "CC Weapon",
+              "mod": [],
+              "q": 1
+            },
+            {
+              "id": 65,
+              "name": "Nanopulser",
+              "mod": [],
+              "q": 1
+            },
+            {
+              "id": 154,
+              "name": "Pitcher",
+              "mod": [],
+              "q": 1
+            }
+          ],
+          "skills": [
+            {
+              "id": 83,
+              "name": "Religious Troop",
+              "mod": [],
+              "q": 1
+            },
+            {
+              "id": 1000,
+              "name": "Hacker",
+              "mod": [],
+              "q": 1
+            }
+          ],
+          "equip": [
+            {
+              "id": 100,
+              "name": "Hacking Device",
+              "mod": [],
+              "q": 1
+            }
+          ],
+          "primary": {
+            "id": 33,
+            "name": "Combi Rifle",
+            "ps": 7,
+            "b": 3,
+            "save": "ARM",
+            "count": 1,
+            "ammo": 2,
+            "ap": false,
+            "shock": false,
+            "para": false,
+            "em": false,
+            "bands": [
+              [
+                16,
+                3
+              ],
+              [
+                32,
+                -3
+              ],
+              [
+                48,
+                -6
+              ]
+            ],
+            "key": "combi"
+          },
+          "ccw": {
+            "id": 5,
+            "name": "CC Weapon",
+            "ps": 8,
+            "b": 1,
+            "save": "ARM",
+            "count": 1,
+            "ammo": 2,
+            "ap": false,
+            "shock": false,
+            "para": false,
+            "em": false
+          }
+        }
+      ]
+    }
+  ],
+  "weapons": {
+    "hmg": {
+      "name": "Heavy Machine Gun",
+      "b": 4,
+      "ps": 5,
+      "bands": [
+        [
+          8,
+          -3
+        ],
+        [
+          16,
+          0
+        ],
+        [
+          32,
+          3
+        ],
+        [
+          48,
+          -3
+        ]
+      ]
+    },
+    "spitfire": {
+      "name": "Spitfire",
+      "b": 4,
+      "ps": 6,
+      "bands": [
+        [
+          8,
+          0
+        ],
+        [
+          24,
+          3
+        ],
+        [
+          32,
+          -3
+        ],
+        [
+          48,
+          -6
+        ]
+      ]
+    },
+    "combi": {
+      "name": "Combi Rifle",
+      "b": 3,
+      "ps": 7,
+      "bands": [
+        [
+          16,
+          3
+        ],
+        [
+          32,
+          -3
+        ],
+        [
+          48,
+          -6
+        ]
+      ]
+    },
+    "marksman": {
+      "name": "MULTI Marksman Rifle",
+      "b": 3,
+      "ps": 7,
+      "bands": [
+        [
+          8,
+          -3
+        ],
+        [
+          24,
+          3
+        ],
+        [
+          40,
+          -3
+        ],
+        [
+          48,
+          -6
+        ]
+      ]
+    },
+    "multi": {
+      "name": "MULTI Rifle",
+      "b": 3,
+      "ps": 7,
+      "bands": [
+        [
+          16,
+          3
+        ],
+        [
+          32,
+          -3
+        ],
+        [
+          48,
+          -6
+        ]
+      ]
+    }
+  },
+  "martialArts": [
+    {
+      "attack": "0",
+      "opponent": "-3",
+      "damage": "-",
+      "burst": "0",
+      "name": "1"
+    },
+    {
+      "opponent": "-3",
+      "damage": "-",
+      "attack": "+3",
+      "burst": "0",
+      "name": "2"
+    },
+    {
+      "opponent": "-3",
+      "damage": "-",
+      "attack": "+3",
+      "burst": "+1SD",
+      "name": "3"
+    }
+  ]
+}

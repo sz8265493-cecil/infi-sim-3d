@@ -1,0 +1,62 @@
+const {chromium}=require('playwright-core'),assert=require('node:assert/strict'),path=require('node:path')
+const url=require('node:url').pathToFileURL(path.resolve('index.html')).href
+;(async()=>{
+ const b=await chromium.launch({channel:'chrome',args:['--enable-unsafe-swiftshader','--use-angle=swiftshader']})
+ try{
+ const p=await b.newPage({offline:true,viewport:{width:1340,height:810}})
+ const errors=[],net=new Set()
+ p.on('pageerror',e=>{errors.push(e.message);console.log('ERR',e.stack.slice(0,300))})
+ p.on('request',r=>{if(!/^(file:.*index.html$|data:|blob:|about:)/.test(r.url()))net.add(r.url().slice(-80))})
+ await p.goto(url+'#standard')
+ const before=await p.locator('#bottom').innerText()
+ await p.click('#faqButton')
+ const f=p.frameLocator('#faqFrame')
+ await f.locator('#faqCards').waitFor({timeout:8000})
+ const ids=await f.locator('#faqCards [data-lesson]').evaluateAll(items=>items.map(item=>item.dataset.lesson))
+ assert.equal(ids.length,38)
+ assert.equal(await f.locator('[data-check=true]').count(),9)
+ console.log('checks',await f.locator('[data-check=true]').count(),'/',await f.locator('[data-check]').count())
+ await p.screenshot({path:'v16-faq.png'})
+ const check=async id=>{
+  if(process.argv.includes('--one')&&id!=='position')return
+  await f.locator('[data-lesson="'+id+'"]').evaluate(el=>el.click())
+  await f.locator('#faqScene[data-scene="'+id+'"] canvas').waitFor({timeout:4500})
+  assert.equal(await f.locator('#faqScene canvas').evaluate(e=>e.clientHeight>0),true,id)
+  assert.ok((await f.locator('#actionPanel').innerText()).length>0,id)
+  if(id==='position'){
+   await p.screenshot({path:'v16-lesson.png'})
+   console.log('initial',await f.locator('#actionPanel button').evaluateAll(els=>els.map(el=>[el.id,el.innerText.slice(0,12)]).slice(0,8)))
+   await f.locator('#switchBoard').click();await f.locator('#board').waitFor()
+   await f.locator('#switchBoard').click()
+   await f.locator('#beginOrder').evaluate(el=>el.click())
+   await f.locator('#lessonRoute').evaluate(el=>el.click())
+   console.log('sample move',await f.locator('#actionPanel').innerText().then(x=>x.slice(0,140)))
+   await f.locator('#confirmMove').evaluate(el=>el.click())
+   const sel=f.locator('select[data-reaction]').first()
+   const opt=await sel.locator('option').evaluateAll(opt=>opt.map(x=>[x.value,x.textContent]).filter(x=>x[0]))
+   console.log('ARO',opt.slice(0,6))
+   await sel.selectOption(opt[0][0])
+   await f.locator('button[data-commit-reaction]').first().evaluate(el=>el.click())
+   assert.ok(await f.locator('#confirmAROs').isEnabled())
+   await f.locator('#confirmAROs').evaluate(el=>el.click())
+   await f.locator('#idleSecond').evaluate(el=>el.click())
+   if(await f.locator('#confirmAROs').count())await f.locator('#confirmAROs').evaluate(el=>el.click())
+   const target=f.locator('[data-targetpoint]').first()
+   await target.waitFor({timeout:5000})
+   const count=await target.locator('option').count()
+   assert.ok(count>1,'expected multiple legal positions')
+   await target.selectOption({index:count-1})
+   assert.ok(await f.locator('#resolveOrder').isEnabled())
+   console.log('Resolved selection',count,'candidate points')
+   await f.locator('#startAgain').evaluate(el=>el.click())
+  }
+  console.log('OK',id)
+  await f.locator('#toCatalog').evaluate(el=>el.click())
+ }
+ try{for(const id of [...ids,'narrowPassage','lowwall','deployable','rangedDeploy','auditMine80','cybermine'])await check(id)}
+ finally{console.log('network',net.size,[...net].slice(0,5),errors.slice(0,4))}
+ await p.click('#leaveFAQ')
+ assert.equal(await p.locator('#bottom').innerText(),before)
+ assert.deepEqual(errors,[]);assert.equal(net.size,0)
+ }finally{await b.close()}
+})().catch(e=>{console.error(e);process.exitCode=1})

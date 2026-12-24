@@ -1,0 +1,25 @@
+dialog#modal:has(#burstPanel){width:min(670px,95vw);padding:clamp(14px,2vw,28px);box-sizing:border-box}
+#movie #beats:has(>:nth-child(5))>div{font-size:12px;padding:4px 7px}
+#movie #beats:has(>:nth-child(5))>div:first-child{flex-grow:1.25}
+#movie #beats>div small{white-space:normal;overflow-wrap:anywhere}
+#burstPanel{width:100%;font-size:14px}
+#info span{text-wrap:balance}
+@media(max-width:1280px){#info{font-size:12px}}
+#burstPanel h2{margin:6px 0 14px}
+#burstPanel p{color:#bfd1d9;line-height:1.6}
+#burstPanel footer,.burstRow,.burstCounter{display:flex;align-items:center;gap:10px}
+#burstPanel footer{flex-wrap:wrap;justify-content:flex-end}
+.burstList{max-height:40vh;overflow:auto}
+.burstRow{border:1px solid #8ec6da40;background:#07172291;border-radius:7px;margin:4px 0;padding:10px 12px;flex-wrap:wrap}
+.burstRow.chosen{border-color:#43dff090;background:#14627d38}
+.burstRow>div{flex:1;min-width:146px}
+.burstRow small{display:block;margin-top:4px}
+.burstCounter{gap:6px;background:#08162080;border-radius:6px}
+.burstCounter b{min-width:42px;text-align:center;color:#f9d486}
+.burstCounter button{font-size:17px;min-width:34px;padding:6px}
+@media(max-width:1120px){#bottom:has(#aroMode),#bottom:has(#burstOpen){width:max-content;max-width:96vw;flex-wrap:wrap;justify-content:center}}
+
+.frayChoices{display:grid;gap:6px;background:#091e29;padding:12px;margin:10px auto;border-radius:8px}
+.frayChoices b{color:var(--y)}
+.frayChoices select{padding:4px;color:var(--b);background:#142f3b;border:1px solid #458191;border-radius:4px}
+#fray footer{text-align:right}
