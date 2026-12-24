@@ -1,0 +1,9 @@
+// infi-sim working tree · MIT · see tools/sync-rules.mjs
+import * as E from './engine.js';
+import * as S from './states.js';
+import * as V from './saves.js';
+const participant=u=>S.onTable(u)&&S.active(u)&&!u.isDeployable&&!['immA','immB'].some(k=>S.has(u,k));
+export function sync(units,terrain){for(const u of units){u.engagedPeers=[];u.engagedAllies={};if(!participant(u))continue;const linked=new Set([u.id]),queue=[u];while(queue.length){const a=queue.shift();for(const b of units)if(!linked.has(b.id)&&participant(b)&&a.team!==b.team&&E.inContact(a,b,terrain)){linked.add(b.id);queue.push(b);}}if(linked.size<2)continue;u.engagedPeers=units.filter(v=>v.id!==u.id&&linked.has(v.id)).map(v=>({id:v.id,name:v.name,team:v.team,x:v.x,y:v.y,z:v.z||0,s:v.s,baseRadius:v.baseRadius,prone:v.prone,hp:v.hp,states:[...v.states]}));for(const v of u.engagedPeers)(u.engagedAllies[v.team]??=[]).push(v.id);}}
+export const penalty=(a,b)=>-6*(b.engagedAllies?.[a.team]?.length||0);
+export function failures(shots){const out=[];for(const s of shots){const allies=s.target?.engagedAllies?.[s.actor.team]||[];if(!allies.length||s.mode.kind!=='bs'||s.mode.template||s.invalid)continue;for(const die of s.dice.filter(d=>d>s.sv))out.push({actorId:s.actor.id,actorName:s.actor.name,targetId:s.target.id,die,sv:s.sv,allies,mode:s.mode,selected:allies.length===1?allies[0]:null});}return out;}
+export function apply(result,entries,units,terrain){for(const e of entries){const a=units.find(u=>u.id===e.actorId),target=units.find(u=>u.id===e.selected);if(!a||!target||!e.allies.includes(e.selected))throw Error('先为每颗失败射击骰选择误伤友军');const p=V.planSaves(target,[-1],0,e.mode,E.cover(a,target,terrain));p.attacker={...a};p.friendlyFire=true;p.friendlyFireDie=e.die;result.extraPlans??=[];result.extraPlans.push(p);}return V.aggregate(result);}
