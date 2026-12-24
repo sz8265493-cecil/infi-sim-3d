@@ -1,0 +1,36 @@
+{
+  "downloaded": "2026-10-27",
+  "owner": "Corvus Belli; original rights retained",
+  "images": [
+    {
+      "source": "https://assets.corvusbelli.net/wiki/dogged0.jpg",
+      "path": "assets/vendor/wiki/dogged0.jpg",
+      "sha256": "7ef14c34dc824743f3069206e45e4057cd19c83cde2d29fb1e582118fcf9455d"
+    },
+    {
+      "source": "https://assets.corvusbelli.net/wiki/nwi0.jpg",
+      "path": "assets/vendor/wiki/nwi0.jpg",
+      "sha256": "b4c159a8256b55b98d3544f3709f59cb636d4dc1cb3392b360e1e9567b6b4852"
+    },
+    {
+      "source": "https://assets.corvusbelli.net/wiki/power-up0.jpg",
+      "path": "assets/vendor/wiki/power-up0.jpg",
+      "sha256": "233db24de1e7cc92979bf376e0d4caadfe8e863b6b8ea885396dbb25727d4b7d"
+    },
+    {
+      "source": "https://assets.corvusbelli.net/wiki/power-up20.jpg",
+      "path": "assets/vendor/wiki/power-up20.jpg",
+      "sha256": "92b83160190e1d29102173151aff255c3a39753aecc1213185c46e12d551c672"
+    },
+    {
+      "source": "https://assets.corvusbelli.net/wiki/proxy_active0.jpg",
+      "path": "assets/vendor/wiki/proxy_active0.jpg",
+      "sha256": "c00d388bfb70933e29653731e8832d174d251e7baaaf2453841640db8ec2b725"
+    },
+    {
+      "source": "https://assets.corvusbelli.net/wiki/transmuted0.jpg",
+      "path": "assets/vendor/wiki/transmuted0.jpg",
+      "sha256": "520eeae9ddf06bb83d2dd82112952638c76675945e27f35306b9eb89daecbc32"
+    }
+  ]
+}
